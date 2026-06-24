@@ -59,25 +59,25 @@ export const Scholarships = () => {
 
   const resetFilters = () => { setCategoryFilter('All'); setStateFilter('All'); setLevelFilter('All'); setIncomeFilter('All'); setGenderFilter('All'); setTypeFilter('All'); setShowBookmarkedOnly(false); setSearchQuery(''); };
 
-  const selectStyle = "w-full bg-[#F4F2FF] border border-[#E8E4F8] rounded-xl px-3 py-2 text-sm text-[#4A4A6A] focus:outline-none focus:ring-2 focus:ring-[#6C5CE7] focus:border-[#6C5CE7]";
-  const labelStyle = "text-[10px] font-bold text-[#A78BFA] uppercase tracking-wider block mb-2";
+  const selectStyle = "w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-sm text-slate-600 focus:outline-none focus:ring-2 focus:ring-indigo-600 focus:border-indigo-600";
+  const labelStyle = "text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-2";
 
   return (
-    <div style={{ background: '#F4F2FF' }} className="min-h-screen py-12">
+    <div className="min-h-screen py-12 bg-slate-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Header */}
         <div className="mb-10 flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div>
-            <div className="inline-flex items-center gap-2 mb-3 px-3 py-1 rounded-full bg-[#EDE9FF] text-[#6C5CE7] text-xs font-semibold">
+            <div className="inline-flex items-center gap-2 mb-3 px-3 py-1 rounded-full bg-scholarships-soft text-scholarships text-xs font-semibold">
               <Award className="w-3.5 h-3.5" /> Scholarship Explorer
             </div>
-            <h1 className="text-3xl font-extrabold text-[#1A1A2E]" style={{ fontFamily: 'Plus Jakarta Sans' }}>Scholarships Directory</h1>
-            <p className="text-[#6B6B8A] text-sm mt-2 max-w-xl leading-relaxed">Discover and bookmark verified government and private financial aid.</p>
+            <h1>Scholarships Directory</h1>
+            <p className="mt-2 max-w-xl">Discover and bookmark verified government and private financial aid.</p>
           </div>
           <button
             onClick={() => setShowBookmarkedOnly(!showBookmarkedOnly)}
-            className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border text-sm font-semibold transition-all ${showBookmarkedOnly ? 'bg-[#6C5CE7] border-[#6C5CE7] text-white shadow-[0_4px_16px_rgba(108,92,231,0.35)]' : 'bg-white border-[#E8E4F8] text-[#4A4A6A] hover:border-[#6C5CE7] hover:text-[#6C5CE7]'}`}
+            className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border text-sm font-semibold transition-all ${showBookmarkedOnly ? 'bg-indigo-600 border-indigo-600 text-white shadow-subtle' : 'bg-white border-slate-200 text-slate-600 hover:border-indigo-600 hover:text-indigo-600'}`}
           >
             {showBookmarkedOnly ? <BookmarkCheck className="w-4 h-4" /> : <Bookmark className="w-4 h-4" />}
             Bookmarked ({bookmarks.length})
@@ -86,12 +86,12 @@ export const Scholarships = () => {
 
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
           {/* Filters */}
-          <div className="lg:col-span-1 bg-white p-6 rounded-2xl border border-[#E8E4F8] shadow-card h-fit space-y-5">
-            <div className="flex items-center justify-between border-b border-[#E8E4F8] pb-4">
-              <span className="font-semibold text-[#1A1A2E] text-sm flex items-center gap-2">
-                <SlidersHorizontal className="w-4 h-4 text-[#6C5CE7]" /> Filters
+          <div className="lg:col-span-1 bg-white p-6 rounded-2xl border border-slate-200 shadow-card h-fit space-y-5">
+            <div className="flex items-center justify-between border-b border-slate-200 pb-4">
+              <span className="font-semibold text-slate-900 text-sm flex items-center gap-2">
+                <SlidersHorizontal className="w-4 h-4 text-indigo-600" /> Filters
               </span>
-              <button onClick={resetFilters} className="text-xs font-semibold text-[#A78BFA] hover:text-[#6C5CE7] transition-colors">Reset All</button>
+              <button onClick={resetFilters} className="text-xs font-semibold text-slate-400 hover:text-indigo-600 transition-colors">Reset All</button>
             </div>
             {[
               { label: 'Category', val: categoryFilter, set: setCategoryFilter, opts: [['All','All Categories'],['Merit','Merit Based'],['Minority','Minority Based'],['General','General / EWS']] },
@@ -110,7 +110,7 @@ export const Scholarships = () => {
               <label className={labelStyle}>Gender</label>
               <div className="grid grid-cols-2 gap-2">
                 {['All','Girls Only'].map(opt => (
-                  <button key={opt} onClick={() => setGenderFilter(opt)} className={`px-3 py-2 rounded-xl border text-xs font-semibold transition-colors ${genderFilter === opt ? 'bg-[#6C5CE7] border-[#6C5CE7] text-white' : 'bg-white border-[#E8E4F8] text-[#4A4A6A] hover:border-[#6C5CE7]'}`}>
+                  <button key={opt} onClick={() => setGenderFilter(opt)} className={`px-3 py-2 rounded-xl border text-xs font-semibold transition-colors ${genderFilter === opt ? 'bg-indigo-600 border-indigo-600 text-white' : 'bg-white border-slate-200 text-slate-600 hover:border-indigo-600 hover:text-indigo-600'}`}>
                     {opt === 'All' ? 'Co-Ed' : 'Girls Only'}
                   </button>
                 ))}
@@ -120,7 +120,7 @@ export const Scholarships = () => {
               <label className={labelStyle}>Provider Type</label>
               <div className="grid grid-cols-3 gap-2">
                 {['All','Government','Private'].map(opt => (
-                  <button key={opt} onClick={() => setTypeFilter(opt)} className={`px-2 py-2 rounded-xl border text-xs font-semibold transition-colors ${typeFilter === opt ? 'bg-[#6C5CE7] border-[#6C5CE7] text-white' : 'bg-white border-[#E8E4F8] text-[#4A4A6A] hover:border-[#6C5CE7]'}`}>{opt}</button>
+                  <button key={opt} onClick={() => setTypeFilter(opt)} className={`px-2 py-2 rounded-xl border text-xs font-semibold transition-colors ${typeFilter === opt ? 'bg-indigo-600 border-indigo-600 text-white' : 'bg-white border-slate-200 text-slate-600 hover:border-indigo-600 hover:text-indigo-600'}`}>{opt}</button>
                 ))}
               </div>
             </div>
@@ -129,14 +129,14 @@ export const Scholarships = () => {
           {/* Main */}
           <div className="lg:col-span-3 space-y-5">
             {/* Toolbar */}
-            <div className="bg-white p-4 rounded-2xl border border-[#E8E4F8] shadow-card flex flex-col md:flex-row gap-3 items-center">
-              <div className="relative flex-grow">
-                <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[#A78BFA]" />
+            <div className="bg-white p-4 rounded-2xl border border-slate-200 shadow-card flex flex-col md:flex-row gap-3 items-center">
+              <div className="relative flex-grow w-full">
+                <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
                 <input type="text" placeholder="Search scholarship name..." value={searchQuery} onChange={e => setSearchQuery(e.target.value)}
-                  className="w-full bg-[#F4F2FF] border border-[#E8E4F8] rounded-xl pl-9 pr-4 py-2.5 text-sm placeholder-[#B0B0CC] focus:outline-none focus:ring-2 focus:ring-[#6C5CE7] text-[#1A1A2E]" />
+                  className="w-full bg-slate-50 border border-slate-200 rounded-xl pl-9 pr-4 py-2.5 text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-600 text-slate-900" />
               </div>
-              <div className="flex items-center gap-2">
-                <ArrowUpDown className="w-4 h-4 text-[#A78BFA]" />
+              <div className="flex items-center gap-2 w-full md:w-auto">
+                <ArrowUpDown className="w-4 h-4 text-slate-400" />
                 <select value={sortBy} onChange={e => setSortBy(e.target.value as any)} className={selectStyle + " !w-auto"}>
                   <option value="name">Sort: A-Z</option>
                   <option value="deadline">Sort: Deadline</option>
@@ -146,38 +146,38 @@ export const Scholarships = () => {
             </div>
 
             {loading ? (
-              <div className="flex justify-center py-20"><div className="animate-spin rounded-full h-10 w-10 border-t-2 border-b-2 border-[#6C5CE7]" /></div>
+              <div className="flex justify-center py-20"><div className="animate-spin rounded-full h-10 w-10 border-t-2 border-b-2 border-indigo-600" /></div>
             ) : filteredList.length > 0 ? (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {filteredList.map(s => {
                   const isBookmarked = bookmarks.includes(s.id);
                   return (
                     <div key={s.id} onClick={() => setSelectedScholarship(s)}
-                      className="bg-white rounded-2xl border border-[#E8E4F8] p-5 flex flex-col justify-between hover:border-[#6C5CE7] hover:shadow-card cursor-pointer group transition-all">
+                      className="bg-white rounded-2xl border border-slate-200 p-5 flex flex-col justify-between hover:border-indigo-600 hover:shadow-card cursor-pointer group transition-all">
                       <div>
                         <div className="flex justify-between items-start gap-3 mb-3">
-                          <span className={`text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider ${s.type === 'Government' ? 'bg-[#EDE9FF] text-[#6C5CE7]' : 'bg-[#FFF0FA] text-[#E91E8C]'}`}>
+                          <span className={`text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider ${s.type === 'Government' ? 'bg-schemes-soft text-schemes' : 'bg-institutions-soft text-institutions'}`}>
                             {s.type}
                           </span>
-                          <button onClick={e => toggleBookmark(s.id, e)} className="p-1.5 rounded-lg hover:bg-[#F4F2FF] text-[#B0B0CC] hover:text-[#6C5CE7] transition-colors">
-                            {isBookmarked ? <BookmarkCheck className="w-4 h-4 text-[#6C5CE7]" /> : <Bookmark className="w-4 h-4" />}
+                          <button onClick={e => toggleBookmark(s.id, e)} className="p-1.5 rounded-lg hover:bg-slate-50 text-slate-400 hover:text-indigo-600 transition-colors">
+                            {isBookmarked ? <BookmarkCheck className="w-4 h-4 text-indigo-600" /> : <Bookmark className="w-4 h-4" />}
                           </button>
                         </div>
-                        <h3 className="font-bold text-[#1A1A2E] text-sm mb-1 line-clamp-2 group-hover:text-[#6C5CE7] transition-colors">{s.name}</h3>
-                        <p className="text-xs text-[#8B8BAA] font-medium mb-4">{s.provider}</p>
-                        <div className="space-y-1.5 text-xs text-[#4A4A6A] mb-4 bg-[#F4F2FF] rounded-xl p-3">
-                          <div className="flex justify-between"><span className="text-[#A78BFA]">Level</span><span className="font-semibold text-[#1A1A2E]">{s.educationLevel}</span></div>
-                          <div className="flex justify-between"><span className="text-[#A78BFA]">Mode</span><span className="font-semibold text-[#1A1A2E]">{s.applicationMode}</span></div>
+                        <h3 className="font-bold text-slate-900 text-sm mb-1 line-clamp-2 group-hover:text-indigo-600 transition-colors">{s.name}</h3>
+                        <p className="text-xs text-slate-500 font-medium mb-4">{s.provider}</p>
+                        <div className="space-y-1.5 text-xs text-slate-600 mb-4 bg-slate-50 rounded-xl p-3">
+                          <div className="flex justify-between"><span className="text-slate-500">Level</span><span className="font-semibold text-slate-900">{s.educationLevel}</span></div>
+                          <div className="flex justify-between"><span className="text-slate-500">Mode</span><span className="font-semibold text-slate-900">{s.applicationMode}</span></div>
                         </div>
                       </div>
-                      <div className="flex items-center justify-between border-t border-[#E8E4F8] pt-4 mt-auto">
+                      <div className="flex items-center justify-between border-t border-slate-200 pt-4 mt-auto">
                         <div>
-                          <span className="text-[10px] text-[#A78BFA] font-bold block uppercase tracking-wider mb-0.5">Benefit</span>
-                          <span className="text-sm font-bold text-[#6C5CE7]">{s.amount_benefits}</span>
+                          <span className="text-[10px] text-slate-400 font-bold block uppercase tracking-wider mb-0.5">Benefit</span>
+                          <span className="text-sm font-bold text-scholarships">{s.amount_benefits}</span>
                         </div>
                         <div className="text-right">
-                          <span className="text-[10px] text-[#A78BFA] font-bold block uppercase tracking-wider mb-0.5">Deadline</span>
-                          <span className="text-xs font-semibold text-[#1A1A2E] flex items-center gap-1"><Calendar className="w-3 h-3 text-[#A78BFA]" />{s.deadline}</span>
+                          <span className="text-[10px] text-slate-400 font-bold block uppercase tracking-wider mb-0.5">Deadline</span>
+                          <span className="text-xs font-semibold text-slate-900 flex items-center gap-1"><Calendar className="w-3 h-3 text-slate-400" />{s.deadline}</span>
                         </div>
                       </div>
                     </div>
@@ -185,11 +185,11 @@ export const Scholarships = () => {
                 })}
               </div>
             ) : (
-              <div className="text-center py-20 bg-white rounded-2xl border border-[#E8E4F8]">
-                <Info className="w-10 h-10 text-[#D4C8FF] mx-auto mb-3" />
-                <h3 className="font-bold text-[#1A1A2E] mb-1">No scholarships found</h3>
-                <p className="text-[#8B8BAA] text-sm mb-4">Adjust filters to see more results.</p>
-                <button onClick={resetFilters} className="px-4 py-2 bg-[#6C5CE7] text-white rounded-xl text-xs font-semibold hover:bg-[#5A4BD1] transition-colors">Clear Filters</button>
+              <div className="text-center py-20 bg-white rounded-2xl border border-slate-200">
+                <Info className="w-10 h-10 text-slate-300 mx-auto mb-3" />
+                <h3 className="font-bold text-slate-900 mb-1">No scholarships found</h3>
+                <p className="text-slate-500 text-sm mb-4">Adjust filters to see more results.</p>
+                <button onClick={resetFilters} className="btn-primary">Clear Filters</button>
               </div>
             )}
           </div>
@@ -199,55 +199,65 @@ export const Scholarships = () => {
       {/* Details Modal */}
       {selectedScholarship && (
         <div className="fixed inset-0 z-50 overflow-y-auto" role="dialog" aria-modal="true">
-          <div className="fixed inset-0 bg-[#1A1A2E]/50 backdrop-blur-sm" onClick={() => setSelectedScholarship(null)} />
+          <div className="fixed inset-0 bg-slate-900/50 backdrop-blur-sm" onClick={() => setSelectedScholarship(null)} />
           <div className="flex min-h-full items-center justify-center p-4">
-            <div className="w-full max-w-2xl bg-white rounded-3xl shadow-2xl p-8 relative border border-[#E8E4F8]">
-              <button onClick={() => setSelectedScholarship(null)} className="absolute top-4 right-4 p-2 rounded-xl hover:bg-[#F4F2FF] text-[#A78BFA] hover:text-[#6C5CE7] transition-colors">
+            <div className="w-full max-w-2xl bg-white rounded-3xl shadow-elevated p-8 relative border border-slate-200">
+              <button onClick={() => setSelectedScholarship(null)} className="absolute top-4 right-4 p-2 rounded-xl hover:bg-slate-50 text-slate-400 hover:text-indigo-600 transition-colors">
                 <X className="w-5 h-5" />
               </button>
               <div className="mb-6 pr-8">
-                <span className="inline-block px-3 py-1 bg-[#EDE9FF] text-[#6C5CE7] text-[10px] font-bold rounded-full uppercase tracking-wider mb-3">
+                <span className="inline-block px-3 py-1 bg-scholarships-soft text-scholarships text-[10px] font-bold rounded-full uppercase tracking-wider mb-3">
                   {selectedScholarship.category} Scholarship
                 </span>
-                <h2 className="text-2xl font-extrabold text-[#1A1A2E] leading-tight" style={{ fontFamily: 'Plus Jakarta Sans' }}>{selectedScholarship.name}</h2>
-                <p className="text-xs text-[#8B8BAA] font-medium mt-2">Provided by: {selectedScholarship.provider}</p>
+                <h2 className="text-2xl font-extrabold text-slate-900 leading-tight">{selectedScholarship.name}</h2>
+                <p className="text-xs text-slate-500 font-medium mt-2">Provided by: {selectedScholarship.provider}</p>
               </div>
               <div className="mb-5">
-                <p className="text-[10px] font-bold text-[#A78BFA] uppercase tracking-wider mb-2">Description</p>
-                <p className="text-[#4A4A6A] text-sm leading-relaxed">{selectedScholarship.description}</p>
+                <p className="text-[10px] font-bold text-slate-400 uppercase tracking-wider mb-2">Description</p>
+                <p className="text-slate-600 text-sm leading-relaxed">{selectedScholarship.description}</p>
               </div>
-              <div className="mb-6 bg-[#F4F2FF] rounded-2xl p-4">
-                <p className="text-[10px] font-bold text-[#A78BFA] uppercase tracking-wider mb-3 flex items-center gap-1.5"><CheckSquare className="w-3.5 h-3.5" /> Eligibility Requirements</p>
+              <div className="mb-6 bg-slate-50 rounded-2xl p-4">
+                <p className="text-[10px] font-bold text-slate-500 uppercase tracking-wider mb-3 flex items-center gap-1.5"><CheckSquare className="w-3.5 h-3.5" /> Eligibility Requirements</p>
                 <ul className="space-y-2">
                   {selectedScholarship.eligibilityChecklist.map((item, idx) => (
-                    <li key={idx} className="text-sm text-[#1A1A2E] flex items-start gap-2">
-                      <span className="w-1.5 h-1.5 rounded-full bg-[#6C5CE7] flex-shrink-0 mt-1.5" />
+                    <li key={idx} className="text-sm text-slate-900 flex items-start gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-scholarships flex-shrink-0 mt-1.5" />
                       {item}
                     </li>
                   ))}
                 </ul>
               </div>
+              <div className="mb-6">
+                <p className="text-[10px] font-bold text-slate-400 uppercase tracking-wider mb-3">Similar Scholarships</p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {scholarships.filter(s => s.id !== selectedScholarship.id && (s.category === selectedScholarship.category || s.educationLevel === selectedScholarship.educationLevel)).slice(0, 2).map(s => (
+                    <div key={s.id} onClick={() => setSelectedScholarship(s)} className="p-3 bg-white border border-slate-200 rounded-xl cursor-pointer hover:border-indigo-600 transition-colors">
+                      <p className="text-xs font-bold text-slate-900 line-clamp-1">{s.name}</p>
+                      <p className="text-[10px] text-slate-500 mt-1">{s.amount_benefits}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
                 {[['Region', selectedScholarship.state], ['Max Income', selectedScholarship.incomeLimit], ['Gender', selectedScholarship.gender === 'All' ? 'Co-Ed' : 'Girls Only'], ['Updated', selectedScholarship.lastUpdated]].map(([k, v]) => (
-                  <div key={k} className="bg-[#F4F2FF] p-3 rounded-xl border border-[#E8E4F8]">
-                    <span className="text-[10px] text-[#A78BFA] font-bold block uppercase tracking-wider mb-0.5">{k}</span>
-                    <span className="text-xs font-bold text-[#1A1A2E]">{v}</span>
+                  <div key={k} className="bg-slate-50 p-3 rounded-xl border border-slate-200">
+                    <span className="text-[10px] text-slate-400 font-bold block uppercase tracking-wider mb-0.5">{k}</span>
+                    <span className="text-xs font-bold text-slate-900">{v}</span>
                   </div>
                 ))}
               </div>
-              <div className="flex flex-col sm:flex-row gap-3 items-center justify-between pt-5 border-t border-[#E8E4F8]">
+              <div className="flex flex-col sm:flex-row gap-3 items-center justify-between pt-5 border-t border-slate-200">
                 <div>
-                  <span className="text-[10px] text-[#A78BFA] font-bold block uppercase tracking-wider mb-0.5">Award Value</span>
-                  <span className="text-lg font-extrabold text-[#6C5CE7]" style={{ fontFamily: 'Plus Jakarta Sans' }}>{selectedScholarship.amount_benefits}</span>
+                  <span className="text-[10px] text-slate-400 font-bold block uppercase tracking-wider mb-0.5">Award Value</span>
+                  <span className="text-lg font-extrabold text-scholarships">{selectedScholarship.amount_benefits}</span>
                 </div>
                 <div className="flex gap-2">
                   <button onClick={e => toggleBookmark(selectedScholarship.id, e)}
-                    className={`px-4 py-2.5 rounded-xl border text-xs font-semibold transition-colors ${bookmarks.includes(selectedScholarship.id) ? 'bg-[#6C5CE7] border-[#6C5CE7] text-white' : 'bg-white border-[#E8E4F8] text-[#1A1A2E] hover:border-[#6C5CE7]'}`}>
+                    className={`px-4 py-2.5 rounded-xl border text-xs font-semibold transition-colors ${bookmarks.includes(selectedScholarship.id) ? 'bg-indigo-600 border-indigo-600 text-white' : 'bg-white border-slate-200 text-slate-900 hover:border-indigo-600'}`}>
                     {bookmarks.includes(selectedScholarship.id) ? 'Bookmarked' : 'Bookmark'}
                   </button>
                   <a href={selectedScholarship.application_link} target="_blank" rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl text-xs font-semibold text-white transition-all"
-                    style={{ background: 'linear-gradient(135deg,#6C5CE7,#A78BFA)' }}>
+                    className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl text-xs font-semibold text-white transition-all bg-indigo-600 hover:bg-indigo-700">
                     Apply Now <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 </div>

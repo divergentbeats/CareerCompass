@@ -1,39 +1,123 @@
 [
   {
-    "id": "1",
+    "id": "p12-btech",
     "title": "B.E. / B.Tech",
-    "description": "Engineering Degree",
+    "description": "A 4-year undergraduate professional degree in engineering and technology disciplines.",
     "duration": "4 Years",
-    "eligibility": "12th Science (PCM)",
+    "eligibility": "12th Science (PCM) + KCET/COMEDK/JEE",
     "career_options": [
       "Software Engineer",
-      "Civil Engineer"
+      "Civil Engineer",
+      "Mechanical Engineer",
+      "Data Scientist"
     ],
-    "next_steps_urls": []
+    "next_steps_urls": [
+      {
+        "name": "KEA (KCET)",
+        "url": "http://kea.kar.nic.in/"
+      },
+      {
+        "name": "COMEDK",
+        "url": "https://www.comedk.org/"
+      }
+    ]
   },
   {
-    "id": "2",
-    "title": "MBBS / BDS",
-    "description": "Medical Degree",
+    "id": "p12-mbbs",
+    "title": "MBBS / BDS / BAMS",
+    "description": "Professional degrees in medicine, dentistry, and Ayurveda/Homeopathy.",
     "duration": "5.5 Years",
-    "eligibility": "12th Science (PCB) + NEET",
+    "eligibility": "12th Science (PCB) + NEET UG",
     "career_options": [
       "Doctor",
-      "Dentist"
+      "Surgeon",
+      "Dentist",
+      "Ayurvedic Physician"
     ],
-    "next_steps_urls": []
+    "next_steps_urls": [
+      {
+        "name": "NEET UG (NTA)",
+        "url": "https://neet.nta.nic.in/"
+      }
+    ]
   },
   {
-    "id": "3",
+    "id": "p12-bcom",
     "title": "B.Com / BBA",
-    "description": "Commerce & Management",
-    "duration": "3 Years",
-    "eligibility": "12th Commerce/Science",
+    "description": "3 to 4-year undergraduate degrees focusing on commerce, business administration, accounting, and finance.",
+    "duration": "3-4 Years",
+    "eligibility": "12th Commerce or Science",
     "career_options": [
       "Accountant",
-      "Manager",
-      "CA"
+      "Business Analyst",
+      "Marketing Executive",
+      "Financial Advisor"
     ],
-    "next_steps_urls": []
+    "next_steps_urls": [
+      {
+        "name": "UUCMS (Karnataka Univ Admissions)",
+        "url": "https://uucms.karnataka.gov.in/"
+      }
+    ]
+  },
+  {
+    "id": "p12-ca",
+    "title": "Chartered Accountancy (CA)",
+    "description": "A prestigious professional accounting qualification awarded by ICAI.",
+    "duration": "4.5-5 Years",
+    "eligibility": "12th Pass (Any Stream) + CA Foundation",
+    "career_options": [
+      "Chartered Accountant",
+      "Tax Consultant",
+      "Auditor"
+    ],
+    "next_steps_urls": [
+      {
+        "name": "ICAI",
+        "url": "https://www.icai.org/"
+      }
+    ]
+  },
+  {
+    "id": "p12-law",
+    "title": "Integrated Law (BA LLB / BBA LLB)",
+    "description": "A 5-year integrated program combining a bachelor's degree with a degree in law.",
+    "duration": "5 Years",
+    "eligibility": "12th Pass (Any Stream) + CLAT/LSAT",
+    "career_options": [
+      "Lawyer",
+      "Corporate Counsel",
+      "Judge",
+      "Legal Advisor"
+    ],
+    "next_steps_urls": [
+      {
+        "name": "CLAT Consortium",
+        "url": "https://consortiumofnlus.ac.in/"
+      }
+    ]
+  },
+  {
+    "id": "p12-design",
+    "title": "B.Des / B.Arch",
+    "description": "Professional degrees in design (fashion, product, graphic) and architecture.",
+    "duration": "4-5 Years",
+    "eligibility": "12th Pass + NID/NIFT/NATA/JEE Paper 2",
+    "career_options": [
+      "Architect",
+      "Fashion Designer",
+      "UX/UI Designer",
+      "Interior Designer"
+    ],
+    "next_steps_urls": [
+      {
+        "name": "NATA",
+        "url": "https://www.nata.in/"
+      },
+      {
+        "name": "NID",
+        "url": "https://admissions.nid.edu/"
+      }
+    ]
   }
 ]

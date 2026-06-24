@@ -1,182 +1,826 @@
 [
   {
-    "id": "col-1",
+    "id": "inst-0",
+    "name": "Indian Institute of Science (IISc)",
+    "district": "Bengaluru",
+    "city": "Bengaluru",
+    "type": "Autonomous",
+    "courses_offered": [
+      "Research",
+      "Ph.D",
+      "M.Tech",
+      "B.Sc (Research)"
+    ],
+    "website": "https://iisc.ac.in",
+    "contact": "See website",
+    "description": "Premier institute for advanced scientific and technological research."
+  },
+  {
+    "id": "inst-1",
     "name": "R.V. College of Engineering (RVCE)",
-    "district": "Bangalore",
+    "district": "Bengaluru",
+    "city": "Bengaluru",
     "type": "Private / Aided",
-    "courses_offered": ["Computer Science Engineering", "Electronics & Communication", "Mechanical Engineering", "Civil Engineering"],
+    "courses_offered": [
+      "Computer Science",
+      "Electronics",
+      "Mechanical",
+      "Civil"
+    ],
     "website": "https://www.rvce.edu.in",
-    "contact": "080-68188100"
+    "contact": "See website",
+    "description": "One of the top private engineering colleges in Karnataka."
   },
   {
-    "id": "col-2",
-    "name": "BMS College of Engineering (BMSCE)",
-    "district": "Bangalore",
+    "id": "inst-2",
+    "name": "BMS College of Engineering",
+    "district": "Bengaluru",
+    "city": "Bengaluru",
     "type": "Private / Aided",
-    "courses_offered": ["Information Science", "Artificial Intelligence", "Electrical & Electronics"],
+    "courses_offered": [
+      "Information Science",
+      "AI & ML",
+      "Electrical",
+      "Architecture"
+    ],
     "website": "https://bmsce.ac.in",
-    "contact": "080-26622130"
+    "contact": "See website",
+    "description": "The first private engineering college in India, established in 1946."
   },
   {
-    "id": "col-3",
-    "name": "University Visvesvaraya College of Engineering (UVCE)",
-    "district": "Bangalore",
-    "type": "Government",
-    "courses_offered": ["Computer Science", "Mechanical Engineering", "Architecture"],
-    "website": "https://uvce.ac.in",
-    "contact": "080-22961000"
-  },
-  {
-    "id": "col-4",
-    "name": "PES University (PESU)",
-    "district": "Bangalore",
-    "type": "Private",
-    "courses_offered": ["B.Tech Computer Science", "BBA", "B.Des", "B.Com"],
+    "id": "inst-3",
+    "name": "PES University",
+    "district": "Bengaluru",
+    "city": "Bengaluru",
+    "type": "Private University",
+    "courses_offered": [
+      "Computer Science",
+      "Electronics",
+      "BBA",
+      "B.Des"
+    ],
     "website": "https://pes.edu",
-    "contact": "080-26721983"
+    "contact": "See website",
+    "description": "Ranked highly for engineering and management programs."
   },
   {
-    "id": "col-5",
-    "name": "Mysore Medical College and Research Institute (MMCRI)",
-    "district": "Mysore",
+    "id": "inst-4",
+    "name": "M.S. Ramaiah Institute of Technology",
+    "district": "Bengaluru",
+    "city": "Bengaluru",
+    "type": "Autonomous",
+    "courses_offered": [
+      "Computer Science",
+      "Information Science",
+      "Biotechnology"
+    ],
+    "website": "https://www.msrit.edu",
+    "contact": "See website",
+    "description": "Renowned autonomous engineering college."
+  },
+  {
+    "id": "inst-5",
+    "name": "University Visvesvaraya College of Engineering (UVCE)",
+    "district": "Bengaluru",
+    "city": "Bengaluru",
     "type": "Government",
-    "courses_offered": ["MBBS", "MD", "MS", "Diploma in Medical Lab Technology"],
-    "website": "http://www.mysoremedicalcollege.com",
-    "contact": "0821-2520512"
+    "courses_offered": [
+      "Mechanical",
+      "Civil",
+      "Architecture",
+      "Computer Science"
+    ],
+    "website": "https://uvce.ac.in",
+    "contact": "See website",
+    "description": "One of the oldest engineering colleges in the country, run by the state."
   },
   {
-    "id": "col-6",
-    "name": "National Institute of Technology Karnataka (NITK)",
-    "district": "Mangalore",
+    "id": "inst-6",
+    "name": "Bangalore Medical College and Research Institute",
+    "district": "Bengaluru",
+    "city": "Bengaluru",
     "type": "Government",
-    "courses_offered": ["B.Tech Computer Science", "Civil Engineering", "Chemical Engineering"],
-    "website": "https://www.nitk.ac.in",
-    "contact": "0824-2474000"
+    "courses_offered": [
+      "MBBS",
+      "MD",
+      "MS",
+      "Paramedical"
+    ],
+    "website": "http://www.bmcri.org",
+    "contact": "See website",
+    "description": "Top government medical college attached to Victoria Hospital."
   },
   {
-    "id": "col-7",
-    "name": "Kasturba Medical College (KMC)",
-    "district": "Mangalore",
-    "type": "Private",
-    "courses_offered": ["MBBS", "BDS", "Allied Health Sciences", "Nursing"],
-    "website": "https://manipal.edu/kmc-mangalore.html",
-    "contact": "0824-2422271"
-  },
-  {
-    "id": "col-8",
-    "name": "St. Joseph's College of Commerce (SJCC)",
-    "district": "Bangalore",
-    "type": "Private / Aided",
-    "courses_offered": ["B.Com (General)", "BBA", "B.Com (Finance)", "M.Com"],
+    "id": "inst-7",
+    "name": "St. Joseph's College of Commerce",
+    "district": "Bengaluru",
+    "city": "Bengaluru",
+    "type": "Autonomous",
+    "courses_offered": [
+      "B.Com",
+      "BBA",
+      "M.Com"
+    ],
     "website": "https://www.sjcc.edu.in",
-    "contact": "080-25360644"
+    "contact": "See website",
+    "description": "Premier institution exclusively dedicated to commerce education."
   },
   {
-    "id": "col-9",
-    "name": "Mount Carmel College (MCC)",
-    "district": "Bangalore",
-    "type": "Private",
-    "courses_offered": ["B.A. Psychology", "B.Sc Computer Science", "B.Com", "BBA"],
+    "id": "inst-8",
+    "name": "Mount Carmel College",
+    "district": "Bengaluru",
+    "city": "Bengaluru",
+    "type": "Autonomous",
+    "courses_offered": [
+      "B.A",
+      "B.Sc",
+      "B.Com",
+      "BBA"
+    ],
     "website": "https://mccblr.edu.in",
-    "contact": "080-22261487"
+    "contact": "See website",
+    "description": "Renowned women's college for arts, science, and commerce."
   },
   {
-    "id": "col-10",
-    "name": "Karnatak Arts College",
-    "district": "Dharwad",
+    "id": "inst-9",
+    "name": "Christ University",
+    "district": "Bengaluru",
+    "city": "Bengaluru",
+    "type": "Deemed University",
+    "courses_offered": [
+      "B.A",
+      "B.Sc",
+      "BBA",
+      "Law",
+      "Engineering"
+    ],
+    "website": "https://christuniversity.in",
+    "contact": "See website",
+    "description": "Highly reputed private university known for comprehensive programs."
+  },
+  {
+    "id": "inst-10",
+    "name": "Government Science College",
+    "district": "Bengaluru",
+    "city": "Bengaluru",
     "type": "Government",
-    "courses_offered": ["B.A. English", "History", "Political Science", "Journalism"],
-    "website": "http://kacd.ac.in",
-    "contact": "0836-2215307"
+    "courses_offered": [
+      "B.Sc Physics",
+      "B.Sc Mathematics",
+      "B.Sc Chemistry"
+    ],
+    "website": "https://gscblr.karnataka.gov.in",
+    "contact": "See website",
+    "description": "Leading government institute for pure sciences."
   },
   {
-    "id": "col-11",
+    "id": "inst-11",
+    "name": "Dayananda Sagar College of Engineering",
+    "district": "Bengaluru",
+    "city": "Bengaluru",
+    "type": "Private",
+    "courses_offered": [
+      "Aeronautical",
+      "Automobile",
+      "Computer Science"
+    ],
+    "website": "https://www.dsce.edu.in",
+    "contact": "See website",
+    "description": "Large engineering campus under DSI."
+  },
+  {
+    "id": "inst-12",
+    "name": "JSS Science and Technology University (SJCE)",
+    "district": "Mysuru",
+    "city": "Mysuru",
+    "type": "Private University",
+    "courses_offered": [
+      "Environmental Engineering",
+      "Polymer Science",
+      "Computer Science"
+    ],
+    "website": "https://jssstuniv.in",
+    "contact": "See website",
+    "description": "A top engineering campus known originally as SJCE."
+  },
+  {
+    "id": "inst-13",
+    "name": "National Institute of Engineering (NIE)",
+    "district": "Mysuru",
+    "city": "Mysuru",
+    "type": "Private / Aided",
+    "courses_offered": [
+      "Mechanical",
+      "Civil",
+      "Electrical",
+      "Computer Science"
+    ],
+    "website": "https://nie.ac.in",
+    "contact": "See website",
+    "description": "One of the oldest engineering colleges in Karnataka."
+  },
+  {
+    "id": "inst-14",
+    "name": "Mysore Medical College and Research Institute",
+    "district": "Mysuru",
+    "city": "Mysuru",
+    "type": "Government",
+    "courses_offered": [
+      "MBBS",
+      "MD",
+      "MS",
+      "Diploma in Medical Lab Technology"
+    ],
+    "website": "http://www.mysoremedicalcollege.com",
+    "contact": "See website",
+    "description": "Heritage medical college established by the Wadiyars."
+  },
+  {
+    "id": "inst-15",
+    "name": "St. Philomena's College",
+    "district": "Mysuru",
+    "city": "Mysuru",
+    "type": "Autonomous",
+    "courses_offered": [
+      "B.A",
+      "B.Sc",
+      "B.Com",
+      "BSW"
+    ],
+    "website": "https://stphilos.ac.in",
+    "contact": "See website",
+    "description": "Leading autonomous arts and science degree college."
+  },
+  {
+    "id": "inst-16",
+    "name": "Vidyavardhaka College of Engineering",
+    "district": "Mysuru",
+    "city": "Mysuru",
+    "type": "Private",
+    "courses_offered": [
+      "Computer Science",
+      "Information Science",
+      "Mechanical"
+    ],
+    "website": "https://vvce.ac.in",
+    "contact": "See website",
+    "description": "Prominent engineering college in the region."
+  },
+  {
+    "id": "inst-17",
+    "name": "All India Institute of Speech and Hearing",
+    "district": "Mysuru",
+    "city": "Mysuru",
+    "type": "Autonomous",
+    "courses_offered": [
+      "B.ASLP",
+      "M.Sc (Speech-Language Pathology)",
+      "Ph.D"
+    ],
+    "website": "https://aiishmysore.in",
+    "contact": "See website",
+    "description": "Premier institute for speech and hearing studies."
+  },
+  {
+    "id": "inst-18",
+    "name": "National Institute of Technology Karnataka (NITK)",
+    "district": "Mangaluru",
+    "city": "Mangaluru",
+    "type": "Government (Central)",
+    "courses_offered": [
+      "B.Tech",
+      "M.Tech",
+      "Ph.D",
+      "MCA"
+    ],
+    "website": "https://www.nitk.ac.in",
+    "contact": "See website",
+    "description": "Institute of National Importance offering top engineering programs."
+  },
+  {
+    "id": "inst-19",
+    "name": "St. Aloysius College",
+    "district": "Mangaluru",
+    "city": "Mangaluru",
+    "type": "Autonomous",
+    "courses_offered": [
+      "B.A",
+      "B.Sc",
+      "B.Com",
+      "BBA",
+      "BCA"
+    ],
+    "website": "https://staloysius.edu.in",
+    "contact": "See website",
+    "description": "Historic degree college with a wide array of programs."
+  },
+  {
+    "id": "inst-20",
+    "name": "Father Muller Medical College",
+    "district": "Mangaluru",
+    "city": "Mangaluru",
+    "type": "Private",
+    "courses_offered": [
+      "MBBS",
+      "MD",
+      "MS",
+      "Allied Health Sciences"
+    ],
+    "website": "https://fathermuller.edu.in",
+    "contact": "See website",
+    "description": "Renowned medical college and hospital."
+  },
+  {
+    "id": "inst-21",
+    "name": "Sahyadri College of Engineering & Management",
+    "district": "Mangaluru",
+    "city": "Mangaluru",
+    "type": "Private",
+    "courses_offered": [
+      "Data Science",
+      "Computer Science",
+      "MBA"
+    ],
+    "website": "https://sahyadri.edu.in",
+    "contact": "See website",
+    "description": "Modern engineering and management institution."
+  },
+  {
+    "id": "inst-22",
+    "name": "Nitte (Deemed to be University)",
+    "district": "Mangaluru",
+    "city": "Mangaluru",
+    "type": "Deemed University",
+    "courses_offered": [
+      "Medicine",
+      "Dentistry",
+      "Engineering",
+      "Pharmacy"
+    ],
+    "website": "https://nitte.edu.in",
+    "contact": "See website",
+    "description": "High-ranking multi-disciplinary university."
+  },
+  {
+    "id": "inst-23",
+    "name": "KLE Technological University (Belagavi Campus)",
+    "district": "Belagavi",
+    "city": "Belagavi",
+    "type": "Private University",
+    "courses_offered": [
+      "Computer Science",
+      "Civil",
+      "Mechanical"
+    ],
+    "website": "https://kletech.ac.in",
+    "contact": "See website",
+    "description": "KLE group's prominent engineering campus."
+  },
+  {
+    "id": "inst-24",
+    "name": "Jawaharlal Nehru Medical College (JNMC)",
+    "district": "Belagavi",
+    "city": "Belagavi",
+    "type": "Private",
+    "courses_offered": [
+      "MBBS",
+      "MD",
+      "MS",
+      "Public Health"
+    ],
+    "website": "https://jnmc.edu",
+    "contact": "See website",
+    "description": "Top medical college under KLE Academy of Higher Education."
+  },
+  {
+    "id": "inst-25",
+    "name": "Gogte Institute of Technology (GIT)",
+    "district": "Belagavi",
+    "city": "Belagavi",
+    "type": "Autonomous",
+    "courses_offered": [
+      "Aeronautical",
+      "Architecture",
+      "Computer Science"
+    ],
+    "website": "https://git.edu",
+    "contact": "See website",
+    "description": "Highly rated autonomous engineering institute."
+  },
+  {
+    "id": "inst-26",
+    "name": "Government Polytechnic, Belagavi",
+    "district": "Belagavi",
+    "city": "Belagavi",
+    "type": "Government",
+    "courses_offered": [
+      "Diploma in Mechanical",
+      "Civil",
+      "Electrical"
+    ],
+    "website": "https://gptbelagavi.karnataka.gov.in",
+    "contact": "See website",
+    "description": "Major government diploma institute."
+  },
+  {
+    "id": "inst-27",
+    "name": "Indian Institute of Technology (IIT) Dharwad",
+    "district": "Hubballi-Dharwad",
+    "city": "Hubballi-Dharwad",
+    "type": "Government (Central)",
+    "courses_offered": [
+      "B.Tech",
+      "M.Tech",
+      "Ph.D"
+    ],
+    "website": "https://iitdh.ac.in",
+    "contact": "See website",
+    "description": "Premier engineering institute."
+  },
+  {
+    "id": "inst-28",
+    "name": "Indian Institute of Information Technology (IIIT) Dharwad",
+    "district": "Hubballi-Dharwad",
+    "city": "Hubballi-Dharwad",
+    "type": "Government (Central)",
+    "courses_offered": [
+      "B.Tech CSE",
+      "B.Tech DSAI",
+      "B.Tech ECE"
+    ],
+    "website": "https://iiitdwd.ac.in",
+    "contact": "See website",
+    "description": "Institute of National Importance in IT."
+  },
+  {
+    "id": "inst-29",
+    "name": "KLE Technological University (BVB)",
+    "district": "Hubballi-Dharwad",
+    "city": "Hubballi-Dharwad",
+    "type": "Private University",
+    "courses_offered": [
+      "Automation & Robotics",
+      "Computer Science",
+      "Civil"
+    ],
+    "website": "https://www.kletech.ac.in",
+    "contact": "See website",
+    "description": "Highly respected technological university (formerly BVB)."
+  },
+  {
+    "id": "inst-30",
+    "name": "SDM College of Medical Sciences",
+    "district": "Hubballi-Dharwad",
+    "city": "Hubballi-Dharwad",
+    "type": "Private",
+    "courses_offered": [
+      "MBBS",
+      "Nursing",
+      "Physiotherapy"
+    ],
+    "website": "https://sdmmedicalcollege.org",
+    "contact": "See website",
+    "description": "Prominent medical education and healthcare center."
+  },
+  {
+    "id": "inst-31",
+    "name": "Karnatak Science College",
+    "district": "Hubballi-Dharwad",
+    "city": "Hubballi-Dharwad",
+    "type": "Government",
+    "courses_offered": [
+      "B.Sc",
+      "BCA",
+      "M.Sc"
+    ],
+    "website": "https://kscd.ac.in",
+    "contact": "See website",
+    "description": "Historical science college under Karnatak University."
+  },
+  {
+    "id": "inst-32",
+    "name": "Jawaharlal Nehru National College of Engineering (JNNCE)",
+    "district": "Shivamogga",
+    "city": "Shivamogga",
+    "type": "Private",
+    "courses_offered": [
+      "Computer Science",
+      "Information Science",
+      "Civil"
+    ],
+    "website": "https://jnnce.ac.in",
+    "contact": "See website",
+    "description": "Leading engineering college in Malnad region."
+  },
+  {
+    "id": "inst-33",
+    "name": "Sahyadri Science College",
+    "district": "Shivamogga",
+    "city": "Shivamogga",
+    "type": "Government",
+    "courses_offered": [
+      "B.Sc",
+      "BCA",
+      "M.Sc"
+    ],
+    "website": "https://kuvempu.ac.in/ssc",
+    "contact": "See website",
+    "description": "Constituent college of Kuvempu University."
+  },
+  {
+    "id": "inst-34",
+    "name": "Shivamogga Institute of Medical Sciences (SIMS)",
+    "district": "Shivamogga",
+    "city": "Shivamogga",
+    "type": "Government",
+    "courses_offered": [
+      "MBBS",
+      "MD",
+      "MS"
+    ],
+    "website": "http://sims-shimoga.com",
+    "contact": "See website",
+    "description": "Government medical college serving the region."
+  },
+  {
+    "id": "inst-35",
+    "name": "Central University of Karnataka",
+    "district": "Kalaburagi",
+    "city": "Kalaburagi",
+    "type": "Government (Central)",
+    "courses_offered": [
+      "Integrated B.Sc-M.Sc",
+      "B.Tech",
+      "M.A",
+      "MBA"
+    ],
+    "website": "https://cuk.ac.in",
+    "contact": "See website",
+    "description": "Central university offering multidisciplinary programs."
+  },
+  {
+    "id": "inst-36",
+    "name": "PDA College of Engineering",
+    "district": "Kalaburagi",
+    "city": "Kalaburagi",
+    "type": "Autonomous",
+    "courses_offered": [
+      "Architecture",
+      "Ceramic & Cement Technology",
+      "Computer Science"
+    ],
+    "website": "https://pdaengg.com",
+    "contact": "See website",
+    "description": "One of the oldest engineering colleges in the Hyderabad-Karnataka region."
+  },
+  {
+    "id": "inst-37",
+    "name": "Mahadevappa Rampure Medical College (MRMC)",
+    "district": "Kalaburagi",
+    "city": "Kalaburagi",
+    "type": "Private",
+    "courses_offered": [
+      "MBBS",
+      "MD",
+      "MS"
+    ],
+    "website": "https://mrmc.hkes.edu.in",
+    "contact": "See website",
+    "description": "Renowned medical institution run by HKES."
+  },
+  {
+    "id": "inst-38",
+    "name": "Bapuji Institute of Engineering and Technology (BIET)",
+    "district": "Davanagere",
+    "city": "Davanagere",
+    "type": "Private",
+    "courses_offered": [
+      "Textile Technology",
+      "Computer Science",
+      "Information Science"
+    ],
+    "website": "https://bietdvg.edu",
+    "contact": "See website",
+    "description": "Well-established engineering college known for diverse branches."
+  },
+  {
+    "id": "inst-39",
+    "name": "JJM Medical College",
+    "district": "Davanagere",
+    "city": "Davanagere",
+    "type": "Private",
+    "courses_offered": [
+      "MBBS",
+      "MD",
+      "MS",
+      "Diploma"
+    ],
+    "website": "https://jjmmc.org",
+    "contact": "See website",
+    "description": "Major medical college serving central Karnataka."
+  },
+  {
+    "id": "inst-40",
+    "name": "GM Institute of Technology",
+    "district": "Davanagere",
+    "city": "Davanagere",
+    "type": "Private",
+    "courses_offered": [
+      "Artificial Intelligence",
+      "Robotics",
+      "Mechanical"
+    ],
+    "website": "https://gmit.ac.in",
+    "contact": "See website",
+    "description": "Modern technical institute."
+  },
+  {
+    "id": "inst-41",
+    "name": "Siddaganga Institute of Technology (SIT)",
+    "district": "Tumakuru",
+    "city": "Tumakuru",
+    "type": "Autonomous",
+    "courses_offered": [
+      "Chemical Engineering",
+      "Telecommunication",
+      "Industrial Engineering",
+      "Computer Science"
+    ],
+    "website": "http://www.sit.ac.in",
+    "contact": "See website",
+    "description": "Premier autonomous engineering institute run by Sri Siddaganga Math."
+  },
+  {
+    "id": "inst-42",
+    "name": "Sri Siddhartha Medical College",
+    "district": "Tumakuru",
+    "city": "Tumakuru",
+    "type": "Private",
+    "courses_offered": [
+      "MBBS",
+      "MD",
+      "MS"
+    ],
+    "website": "https://ssmctumkur.org",
+    "contact": "See website",
+    "description": "Established medical college under Sri Siddhartha Academy of Higher Education."
+  },
+  {
+    "id": "inst-43",
+    "name": "Tumkur University",
+    "district": "Tumakuru",
+    "city": "Tumakuru",
+    "type": "State University",
+    "courses_offered": [
+      "B.A",
+      "B.Sc",
+      "B.Com",
+      "M.Sc",
+      "Ph.D"
+    ],
+    "website": "http://tumkuruniversity.ac.in",
+    "contact": "See website",
+    "description": "State university offering broad arts and science degree programs."
+  },
+  {
+    "id": "inst-44",
+    "name": "Vijayanagara Institute of Medical Sciences (VIMS)",
+    "district": "Ballari",
+    "city": "Ballari",
+    "type": "Government",
+    "courses_offered": [
+      "MBBS",
+      "MD",
+      "MS",
+      "B.Sc Nursing"
+    ],
+    "website": "http://vimsbellary.org.in",
+    "contact": "See website",
+    "description": "Prominent government medical and nursing college."
+  },
+  {
+    "id": "inst-45",
+    "name": "Rao Bahadur Y Mahabaleswarappa Engineering College",
+    "district": "Ballari",
+    "city": "Ballari",
+    "type": "Private",
+    "courses_offered": [
+      "Computer Science",
+      "Electrical",
+      "Mechanical"
+    ],
+    "website": "https://rymec.in",
+    "contact": "See website",
+    "description": "A major engineering institute in the district."
+  },
+  {
+    "id": "inst-46",
     "name": "Manipal Institute of Technology (MIT)",
     "district": "Udupi",
+    "city": "Udupi",
     "type": "Private",
-    "courses_offered": ["B.Tech Computer Science", "Aeronautical Engineering", "Data Science"],
+    "courses_offered": [
+      "Aeronautical",
+      "Mechatronics",
+      "Computer Science",
+      "Biomedical"
+    ],
     "website": "https://manipal.edu/mit.html",
-    "contact": "0820-2922323"
+    "contact": "See website",
+    "description": "Top-ranked private engineering institute globally recognized."
   },
   {
-    "id": "col-12",
-    "name": "B.V. Bhoomaraddi College of Engineering and Technology (KLE Tech)",
-    "district": "Hubli",
+    "id": "inst-47",
+    "name": "Kasturba Medical College (KMC)",
+    "district": "Udupi",
+    "city": "Udupi",
     "type": "Private",
-    "courses_offered": ["Computer Science", "Mechanical Engineering", "Architecture"],
-    "website": "https://www.kletech.ac.in",
-    "contact": "0836-2374150"
+    "courses_offered": [
+      "MBBS",
+      "MD",
+      "MS",
+      "Clinical Psychology"
+    ],
+    "website": "https://manipal.edu/kmc-manipal.html",
+    "contact": "See website",
+    "description": "Pioneering private medical college in India."
   },
   {
-    "id": "col-13",
-    "name": "JSS Medical College",
-    "district": "Mysore",
+    "id": "inst-48",
+    "name": "T. A. Pai Management Institute (TAPMI)",
+    "district": "Udupi",
+    "city": "Udupi",
     "type": "Private",
-    "courses_offered": ["MBBS", "B.Sc Allied Health Sciences", "Pharmacy"],
-    "website": "https://jssuni.edu.in",
-    "contact": "0821-2548416"
+    "courses_offered": [
+      "MBA",
+      "MBA(HR)",
+      "MBA(BKFS)"
+    ],
+    "website": "https://tapmi.edu.in",
+    "contact": "See website",
+    "description": "Premier business school."
   },
   {
-    "id": "col-14",
-    "name": "Government Science College",
-    "district": "Bangalore",
-    "type": "Government",
-    "courses_offered": ["B.Sc Physics", "B.Sc Mathematics", "B.Sc Chemistry"],
-    "website": "https://gscblr.karnataka.gov.in",
-    "contact": "080-22212924"
+    "id": "inst-49",
+    "name": "MGM College",
+    "district": "Udupi",
+    "city": "Udupi",
+    "type": "Private / Aided",
+    "courses_offered": [
+      "B.A",
+      "B.Sc",
+      "B.Com",
+      "BCA"
+    ],
+    "website": "https://mgmudupi.ac.in",
+    "contact": "See website",
+    "description": "Historic degree college serving coastal students."
   },
   {
-    "id": "col-15",
-    "name": "SDM College of Medical Sciences",
-    "district": "Dharwad",
-    "type": "Private",
-    "courses_offered": ["MBBS", "Nursing", "Physiotherapy"],
-    "website": "https://sdmmedicalcollege.org",
-    "contact": "0836-2477777"
-  },
-  {
-    "id": "col-16",
-    "name": "Kristu Jayanti College",
-    "district": "Bangalore",
-    "type": "Private",
-    "courses_offered": ["BBA", "B.Com", "BCA", "B.A. Journalism"],
-    "website": "https://kristujayanti.edu.in",
-    "contact": "080-28465611"
-  },
-  {
-    "id": "col-17",
+    "id": "inst-50",
     "name": "Malnad College of Engineering (MCE)",
     "district": "Hassan",
+    "city": "Hassan",
     "type": "Private / Aided",
-    "courses_offered": ["Civil Engineering", "Computer Science", "Automobile Engineering"],
-    "website": "https://www.mcehassan.ac.in",
-    "contact": "08132-220033"
+    "courses_offered": [
+      "Automobile",
+      "Civil",
+      "Computer Science",
+      "E&E"
+    ],
+    "website": "https://mcehassan.ac.in",
+    "contact": "See website",
+    "description": "An esteemed engineering college partly aided by the government."
   },
   {
-    "id": "col-18",
-    "name": "Government Arts College",
+    "id": "inst-51",
+    "name": "Hassan Institute of Medical Sciences (HIMS)",
     "district": "Hassan",
+    "city": "Hassan",
     "type": "Government",
-    "courses_offered": ["B.A. History", "B.A. Economics", "B.A. Sociology"],
-    "website": "https://gach.karnataka.gov.in",
-    "contact": "08132-220044"
+    "courses_offered": [
+      "MBBS",
+      "B.Sc Nursing",
+      "Paramedical"
+    ],
+    "website": "http://himshassan.karnataka.gov.in",
+    "contact": "See website",
+    "description": "Government medical college improving healthcare access."
   },
   {
-    "id": "col-19",
-    "name": "Jain University",
-    "district": "Bangalore",
-    "type": "Private",
-    "courses_offered": ["B.Tech", "BBA", "B.Com", "B.Des"],
-    "website": "https://www.jainuniversity.ac.in",
-    "contact": "080-46650100"
-  },
-  {
-    "id": "col-20",
-    "name": "Bangalore Medical College and Research Institute (BMCRI)",
-    "district": "Bangalore",
+    "id": "inst-52",
+    "name": "Government Engineering College, Hassan",
+    "district": "Hassan",
+    "city": "Hassan",
     "type": "Government",
-    "courses_offered": ["MBBS", "B.Sc Nursing", "Paramedical"],
-    "website": "http://www.bmcri.org",
-    "contact": "080-26700810"
+    "courses_offered": [
+      "Mechanical",
+      "Civil",
+      "Electronics",
+      "Computer Science"
+    ],
+    "website": "https://gechassan.ac.in",
+    "contact": "See website",
+    "description": "State-run technical education center."
   }
 ]

@@ -1,128 +1,141 @@
 [
   {
-    "id": "poly-1",
+    "id": "poly-gptb",
     "name": "Government Polytechnic, Bangalore",
     "district": "Bangalore",
     "type": "Govt",
-    "courses_offered": ["Computer Science", "Mechanical Engineering", "Civil Engineering", "Electronics & Communication"],
-    "website": "http://gptb.karnataka.gov.in",
-    "contact": "080-22340011"
+    "courses_offered": [
+      "Computer Science",
+      "Mechanical",
+      "Civil",
+      "Electronics & Communication",
+      "Automobile"
+    ],
+    "website": "https://gptbangalore.karnataka.gov.in",
+    "contact": "080-22262932"
   },
   {
-    "id": "poly-2",
-    "name": "Smt. L.V. Polytechnic, Hassan",
-    "district": "Hassan",
-    "type": "Govt",
-    "courses_offered": ["Mechanical Engineering", "Electrical & Electronics", "Civil Engineering"],
-    "website": "http://slvp.karnataka.gov.in",
-    "contact": "08172-268012"
-  },
-  {
-    "id": "poly-3",
+    "id": "poly-gptm",
     "name": "Government Polytechnic, Mangalore",
-    "district": "Mangalore",
+    "district": "Dakshina Kannada",
     "type": "Govt",
-    "courses_offered": ["Chemical Engineering", "Computer Science", "Mechanical Engineering"],
-    "website": "http://gptm.karnataka.gov.in",
+    "courses_offered": [
+      "Chemical",
+      "Computer Science",
+      "Mechanical",
+      "Polymer Technology"
+    ],
+    "website": "https://gptmangalore.karnataka.gov.in",
     "contact": "0824-2211022"
   },
   {
-    "id": "poly-4",
-    "name": "MEI Polytechnic, Bangalore",
+    "id": "poly-mei",
+    "name": "MEI Polytechnic",
     "district": "Bangalore",
-    "type": "Private",
-    "courses_offered": ["Electrical & Electronics", "Electronics & Communication", "Computer Science"],
+    "type": "Private / Aided",
+    "courses_offered": [
+      "Electrical & Electronics",
+      "Computer Science",
+      "Mechanical"
+    ],
     "website": "http://meipolytechnic.com",
     "contact": "080-23371661"
   },
   {
-    "id": "poly-5",
+    "id": "poly-gpt-mysore",
     "name": "Government Polytechnic, Mysore",
     "district": "Mysore",
     "type": "Govt",
-    "courses_offered": ["Civil Engineering", "Mechanical Engineering", "Information Science"],
-    "website": "http://gptmys.karnataka.gov.in",
+    "courses_offered": [
+      "Civil",
+      "Mechanical",
+      "Information Science"
+    ],
+    "website": "https://gptmysuru.karnataka.gov.in",
     "contact": "0821-2443224"
   },
   {
-    "id": "poly-6",
-    "name": "Acharya Polytechnic, Bangalore",
-    "district": "Bangalore",
-    "type": "Private",
-    "courses_offered": ["Aeronautical Engineering", "Computer Science", "Mining Engineering"],
-    "website": "https://acharya.ac.in",
-    "contact": "080-23722222"
-  },
-  {
-    "id": "poly-7",
-    "name": "Government Polytechnic, Hubli",
-    "district": "Hubli",
-    "type": "Govt",
-    "courses_offered": ["Mechanical Engineering", "Electrical & Electronics", "Civil Engineering"],
-    "website": "http://gpthubli.karnataka.gov.in",
-    "contact": "0836-2372025"
-  },
-  {
-    "id": "poly-8",
-    "name": "Government Polytechnic, Belgaum",
-    "district": "Belgaum",
-    "type": "Govt",
-    "courses_offered": ["Civil Engineering", "Mechanical Engineering", "Commercial Practice"],
-    "website": "http://gptbelg.karnataka.gov.in",
-    "contact": "0831-2420055"
-  },
-  {
-    "id": "iti-1",
-    "name": "Government Industrial Training Institute (ITI), Bangalore",
+    "id": "poly-wp-bengaluru",
+    "name": "Government Women's Polytechnic, Bangalore",
     "district": "Bangalore",
     "type": "Govt",
-    "courses_offered": ["Electrician", "Fitter", "Welder", "Computer Operator (COPA)"],
-    "website": "http://det.karnataka.gov.in",
-    "contact": "080-22263435"
+    "courses_offered": [
+      "Computer Science",
+      "Apparel Design",
+      "Electronics",
+      "Commercial Practice"
+    ],
+    "website": "https://wptbangalore.karnataka.gov.in",
+    "contact": "080-22262002"
   },
   {
-    "id": "iti-2",
+    "id": "iti-bengaluru",
+    "name": "Government Industrial Training Institute (ITI), Hosur Road, Bangalore",
+    "district": "Bangalore",
+    "type": "Govt",
+    "courses_offered": [
+      "Electrician",
+      "Fitter",
+      "Turner",
+      "Machinist",
+      "COPA"
+    ],
+    "website": "https://emptrg.kar.nic.in",
+    "contact": "080-26566810"
+  },
+  {
+    "id": "iti-mysore",
     "name": "Government ITI, Mysore",
     "district": "Mysore",
     "type": "Govt",
-    "courses_offered": ["Electrician", "Fitter", "Diesel Mechanic"],
-    "website": "http://det.karnataka.gov.in",
+    "courses_offered": [
+      "Electrician",
+      "Fitter",
+      "Diesel Mechanic",
+      "Electronics Mechanic"
+    ],
+    "website": "https://emptrg.kar.nic.in",
     "contact": "0821-2491234"
   },
   {
-    "id": "iti-3",
-    "name": "St. Aloysius Industrial Training Institute, Mangalore",
-    "district": "Mangalore",
+    "id": "iti-staloysius",
+    "name": "St. Aloysius Industrial Training Institute",
+    "district": "Dakshina Kannada",
     "type": "Private",
-    "courses_offered": ["Motor Mechanic", "Electrician", "Refrigeration & AC Mech"],
+    "courses_offered": [
+      "Motor Mechanic",
+      "Electrician",
+      "Refrigeration & AC Mech",
+      "Plumber"
+    ],
     "website": "http://staloysiusiti.edu.in",
     "contact": "0824-2449710"
   },
   {
-    "id": "iti-4",
-    "name": "Government ITI, Mangalore",
-    "district": "Mangalore",
-    "type": "Govt",
-    "courses_offered": ["Fitter", "Welder", "Electronics Mechanic"],
-    "website": "http://det.karnataka.gov.in",
-    "contact": "0824-2211434"
-  },
-  {
-    "id": "iti-5",
-    "name": "Loyola ITI, Bangalore",
+    "id": "iti-peenya",
+    "name": "Government ITI, Peenya, Bangalore",
     "district": "Bangalore",
-    "type": "Private",
-    "courses_offered": ["Electrician", "Fitter", "Electronics Mechanic"],
-    "website": "http://loyolaitibangalore.com",
-    "contact": "080-26581896"
+    "type": "Govt",
+    "courses_offered": [
+      "Tool & Die Maker",
+      "Fitter",
+      "Welder",
+      "Draftsman Mechanical"
+    ],
+    "website": "https://emptrg.kar.nic.in",
+    "contact": "080-28394200"
   },
   {
-    "id": "iti-6",
-    "name": "Government ITI, Gulbarga",
-    "district": "Gulbarga",
+    "id": "poly-gttc",
+    "name": "Government Tool Room & Training Centre (GTTC), Bangalore",
+    "district": "Bangalore",
     "type": "Govt",
-    "courses_offered": ["Fitter", "Turner", "Welder"],
-    "website": "http://det.karnataka.gov.in",
-    "contact": "08472-221435"
+    "courses_offered": [
+      "Tool & Die Making",
+      "Precision Manufacturing",
+      "Mechatronics"
+    ],
+    "website": "https://gttc.karnataka.gov.in",
+    "contact": "080-23384303"
   }
 ]

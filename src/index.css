@@ -1,60 +1,75 @@
 @import 'tailwindcss';
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
-
 @theme {
-  --color-primary: #6C5CE7;
-  --color-primary-dark: #5A4BD1;
-  --color-primary-light: #A78BFA;
-  --color-accent-pink: #E91E8C;
-  --color-accent-teal: #00B8A9;
-  --color-accent-orange: #F7B731;
-  --color-accent-blue: #4A90D9;
-  --color-soft: #E8E4F8;
-  --color-bg: #F4F2FF;
-  --color-bg-card: #FFFFFF;
+  --color-primary: #4f46e5;
+  --color-primary-dark: #4338ca;
+  --color-primary-light: #818cf8;
+  
+  /* Category Colors */
+  --color-cat-scholarships: #10b981; /* Green */
+  --color-cat-schemes: #3b82f6;      /* Blue */
+  --color-cat-institutions: #f97316; /* Orange */
+  --color-cat-pathways: #8b5cf6;     /* Purple */
+  
+  /* Neutrals: Slate */
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+
+  --color-soft: var(--color-slate-200);
+  --color-bg: var(--color-slate-50);
+  --color-bg-card: #ffffff;
 
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-heading: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 @layer base {
   body {
     @apply font-sans antialiased;
-    background-color: #F4F2FF;
-    color: #1A1A2E;
+    background-color: var(--color-slate-50);
+    color: var(--color-slate-900);
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   }
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-heading);
-    @apply font-bold text-[#1A1A2E] tracking-tight;
+    @apply font-bold text-slate-900 tracking-tight;
   }
 
-  h1 { @apply text-3xl md:text-4xl mb-4 leading-tight; }
-  h2 { @apply text-2xl md:text-3xl mb-3 leading-snug; }
-  h3 { @apply text-xl mb-2 leading-snug; }
-  h4 { @apply text-base mb-1; }
+  h1 { @apply text-4xl md:text-5xl mb-4 leading-tight; }
+  h2 { @apply text-3xl md:text-4xl mb-3 leading-snug; }
+  h3 { @apply text-2xl mb-2 leading-snug; }
+  h4 { @apply text-xl mb-1; }
+  h5 { @apply text-lg; }
+  h6 { @apply text-base; }
 
   p {
-    @apply text-[#4A4A6A] leading-relaxed;
+    @apply text-slate-600 leading-relaxed max-w-prose;
   }
 }
 
 @utility border-soft {
-  border-color: #E8E4F8;
+  border-color: var(--color-slate-200);
 }
 
 @utility shadow-subtle {
-  box-shadow: 0 1px 3px 0 rgba(108, 92, 231, 0.08), 0 1px 2px 0 rgba(108, 92, 231, 0.04);
+  box-shadow: 0 1px 3px 0 rgba(15, 23, 42, 0.05), 0 1px 2px 0 rgba(15, 23, 42, 0.03);
 }
 
 @utility shadow-card {
-  box-shadow: 0 4px 24px 0 rgba(108, 92, 231, 0.10), 0 1px 4px 0 rgba(0,0,0,0.04);
+  box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.05), 0 2px 4px -1px rgba(15, 23, 42, 0.03);
 }
 
 @utility shadow-elevated {
-  box-shadow: 0 8px 40px 0 rgba(108, 92, 231, 0.18), 0 2px 8px 0 rgba(0,0,0,0.06);
+  box-shadow: 0 10px 15px -3px rgba(15, 23, 42, 0.08), 0 4px 6px -2px rgba(15, 23, 42, 0.04);
 }
 
 @utility hover-card {
@@ -70,24 +85,37 @@
 }
 
 @utility btn-primary {
-  @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-[#6C5CE7] hover:bg-[#5A4BD1] text-white rounded-xl font-semibold text-sm transition-all shadow-subtle cursor-pointer;
+  @apply inline-flex items-center justify-center gap-2 px-6 py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl font-semibold text-sm transition-all shadow-subtle cursor-pointer;
 }
 
 @utility btn-secondary {
-  @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-white hover:bg-[#F4F2FF] text-[#1A1A2E] border border-[#E8E4F8] rounded-xl font-semibold text-sm transition-all shadow-subtle cursor-pointer;
+  @apply inline-flex items-center justify-center gap-2 px-6 py-3 bg-white hover:bg-slate-50 text-slate-900 border border-slate-200 rounded-xl font-semibold text-sm transition-all shadow-subtle cursor-pointer;
 }
 
-/* Gradient text utility */
+@utility section-spacing {
+  @apply py-16 md:py-24;
+}
+
+/* Category Accent Classes */
+.bg-scholarships { background-color: var(--color-cat-scholarships); }
+.text-scholarships { color: var(--color-cat-scholarships); }
+.bg-scholarships-soft { background-color: rgba(16, 185, 129, 0.1); color: var(--color-cat-scholarships); }
+
+.bg-schemes { background-color: var(--color-cat-schemes); }
+.text-schemes { color: var(--color-cat-schemes); }
+.bg-schemes-soft { background-color: rgba(59, 130, 246, 0.1); color: var(--color-cat-schemes); }
+
+.bg-institutions { background-color: var(--color-cat-institutions); }
+.text-institutions { color: var(--color-cat-institutions); }
+.bg-institutions-soft { background-color: rgba(249, 115, 22, 0.1); color: var(--color-cat-institutions); }
+
+.bg-pathways { background-color: var(--color-cat-pathways); }
+.text-pathways { color: var(--color-cat-pathways); }
+.bg-pathways-soft { background-color: rgba(139, 92, 246, 0.1); color: var(--color-cat-pathways); }
+
 .text-gradient {
-  background: linear-gradient(135deg, #6C5CE7 0%, #E91E8C 100%);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-cat-pathways) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
-
-/* Card icon background utilities */
-.icon-purple { background: rgba(108, 92, 231, 0.12); color: #6C5CE7; }
-.icon-pink   { background: rgba(233, 30, 140, 0.12); color: #E91E8C; }
-.icon-teal   { background: rgba(0, 184, 169, 0.12);  color: #00B8A9; }
-.icon-orange { background: rgba(247, 183, 49, 0.12); color: #F7B731; }
-.icon-blue   { background: rgba(74, 144, 217, 0.12); color: #4A90D9; }

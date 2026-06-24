@@ -1,39 +1,78 @@
 [
   {
-    "id": "1",
-    "title": "PUC (Pre-University)",
-    "description": "2-year course (Science, Commerce, Arts)",
+    "id": "p10-puc",
+    "title": "Pre-University Course (PUC)",
+    "description": "The standard 2-year higher secondary education (11th and 12th grade) offered by the Karnataka Department of Pre-University Education.",
     "duration": "2 Years",
-    "eligibility": "10th Pass",
+    "eligibility": "10th Pass (SSLC, CBSE, ICSE)",
     "career_options": [
       "Engineering",
       "Medical",
-      "Degree"
+      "Commerce",
+      "Arts/Humanities",
+      "Law"
     ],
-    "next_steps_urls": []
+    "next_steps_urls": [
+      {
+        "name": "KSEAB Official Website",
+        "url": "https://kseab.karnataka.gov.in/"
+      }
+    ]
   },
   {
-    "id": "2",
-    "title": "Diploma (Polytechnic)",
-    "description": "3-year engineering diploma",
+    "id": "p10-polytechnic",
+    "title": "Diploma in Engineering (Polytechnic)",
+    "description": "A 3-year technical diploma program focusing on practical and industry-ready skills in various engineering branches.",
     "duration": "3 Years",
-    "eligibility": "10th Pass",
+    "eligibility": "10th Pass with min 35% marks",
     "career_options": [
       "Junior Engineer",
-      "Lateral Entry to B.Tech"
+      "Technician",
+      "Lateral Entry to B.Tech (2nd Year)"
     ],
-    "next_steps_urls": []
+    "next_steps_urls": [
+      {
+        "name": "DTE Karnataka",
+        "url": "https://dte.karnataka.gov.in/"
+      }
+    ]
   },
   {
-    "id": "3",
-    "title": "ITI (Industrial Training)",
-    "description": "Vocational training for technical trades",
+    "id": "p10-iti",
+    "title": "Industrial Training Institute (ITI)",
+    "description": "Vocational training courses ranging from 6 months to 2 years designed to provide specialized trade skills.",
     "duration": "1-2 Years",
-    "eligibility": "10th Pass",
+    "eligibility": "8th, 10th, or 12th Pass (varies by trade)",
     "career_options": [
-      "Technician",
-      "Mechanic"
+      "Electrician",
+      "Mechanic",
+      "Fitter",
+      "Welder",
+      "Apprentice"
     ],
-    "next_steps_urls": []
+    "next_steps_urls": [
+      {
+        "name": "Skill India",
+        "url": "https://www.skillindiadigital.gov.in/"
+      }
+    ]
+  },
+  {
+    "id": "p10-paramedical",
+    "title": "Paramedical Diploma",
+    "description": "Allied health science diploma courses like DMLT, DOT, DHI for supporting medical professionals.",
+    "duration": "2-3 Years",
+    "eligibility": "10th or 12th Pass",
+    "career_options": [
+      "Lab Technician",
+      "X-Ray Technician",
+      "Health Inspector"
+    ],
+    "next_steps_urls": [
+      {
+        "name": "PMB Karnataka",
+        "url": "http://pmbkarnataka.org/"
+      }
+    ]
   }
 ]

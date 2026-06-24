@@ -6,16 +6,13 @@ import {
 } from 'lucide-react';
 
 const FloatingCard = ({ children, className = '' }: { children: React.ReactNode; className?: string }) => (
-  <div className={`bg-white rounded-2xl p-4 shadow-card border border-[#E8E4F8] ${className}`}>
+  <div className={`bg-white rounded-2xl p-4 shadow-card border border-slate-200 ${className}`}>
     {children}
   </div>
 );
 
-const IconBox = ({
-  icon, color, bg
-}: { icon: React.ReactNode; color: string; bg: string }) => (
-  <div className="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0"
-    style={{ background: bg, color }}>
+const IconBox = ({ icon, colorClass, bgClass }: { icon: React.ReactNode; colorClass: string; bgClass: string }) => (
+  <div className={`w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0 ${bgClass} ${colorClass}`}>
     {icon}
   </div>
 );
@@ -44,85 +41,73 @@ export const Home = () => {
       desc: 'Explore courses and pathways after 10th standard',
       href: '/after-10th',
       icon: <BookOpen className="w-5 h-5" />,
-      bg: 'rgba(108,92,231,0.12)', color: '#6C5CE7',
+      colorClass: 'text-pathways', bgClass: 'bg-pathways-soft',
     },
     {
       title: 'After 12th',
       desc: 'Discover degree courses and career options',
       href: '/after-12th',
       icon: <GraduationCap className="w-5 h-5" />,
-      bg: 'rgba(0,184,169,0.12)', color: '#00B8A9',
+      colorClass: 'text-pathways', bgClass: 'bg-pathways-soft',
     },
     {
       title: 'Scholarships',
       desc: 'Find financial support for your education',
       href: '/scholarships',
       icon: <Award className="w-5 h-5" />,
-      bg: 'rgba(233,30,140,0.12)', color: '#E91E8C',
+      colorClass: 'text-scholarships', bgClass: 'bg-scholarships-soft',
     },
     {
       title: 'Colleges',
       desc: 'Browse colleges and institutions in Karnataka',
       href: '/colleges',
       icon: <Building2 className="w-5 h-5" />,
-      bg: 'rgba(74,144,217,0.12)', color: '#4A90D9',
+      colorClass: 'text-institutions', bgClass: 'bg-institutions-soft',
     },
   ];
 
   return (
-    <div style={{ background: '#F4F2FF' }} className="min-h-screen">
+    <div className="min-h-screen">
 
       {/* ══ HERO SECTION ══ */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-10 lg:pt-20 lg:pb-16">
+      <section className="section-spacing max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
 
           {/* Left: Text */}
           <div>
-            <div className="inline-flex items-center gap-2 mb-6 px-3 py-1.5 rounded-full border border-[#D4C8FF] bg-white text-[#6C5CE7] text-xs font-semibold tracking-wide">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#6C5CE7]" />
+            <div className="inline-flex items-center gap-2 mb-6 px-3 py-1.5 rounded-full border border-indigo-200 bg-indigo-50 text-indigo-700 text-xs font-bold tracking-wide uppercase">
+              <span className="w-1.5 h-1.5 rounded-full bg-indigo-600" />
               Karnataka NSS Initiative
             </div>
 
-            <h1
-              className="text-4xl md:text-5xl font-extrabold leading-tight mb-5"
-              style={{ fontFamily: 'Plus Jakarta Sans, sans-serif', letterSpacing: '-0.03em', color: '#1A1A2E' }}
-            >
+            <h1>
               Navigate your<br />
               educational{' '}
               <span className="text-gradient">future.</span>
             </h1>
 
-            <p className="text-[#6B6B8A] text-base leading-relaxed mb-8 max-w-[46ch]">
+            <p className="mb-8">
               A centralized, verified registry for Karnataka students to discover structured academic pathways, financial aid, and institutional opportunities after 10th and 12th standards.
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-3 mb-8">
-              <Link
-                to="/wizard"
-                className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white transition-all"
-                style={{ background: 'linear-gradient(135deg,#6C5CE7,#A78BFA)', boxShadow: '0 4px 20px rgba(108,92,231,0.40)' }}
-              >
+            <div className="flex flex-col sm:flex-row gap-4 mb-10">
+              <Link to="/wizard" className="btn-primary px-8 py-3.5 text-base">
                 Launch Career Wizard <ArrowUpRight className="w-4 h-4" />
               </Link>
-              <Link
-                to="/dashboard"
-                className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold text-[#4A4A6A] bg-white border border-[#E8E4F8] hover:border-[#6C5CE7] hover:text-[#6C5CE7] transition-all shadow-subtle"
-              >
+              <Link to="/dashboard" className="btn-secondary px-8 py-3.5 text-base">
                 View Insights <ArrowUpRight className="w-4 h-4 opacity-60" />
               </Link>
             </div>
 
-            <div className="flex items-center gap-3 text-sm text-[#8B8BAA]">
+            <div className="flex items-center gap-3 text-sm">
               <div className="flex -space-x-2">
-                {['#6C5CE7','#E91E8C','#00B8A9'].map((c, i) => (
-                  <div key={i} className="w-7 h-7 rounded-full border-2 border-white flex items-center justify-center text-white text-xs font-bold" style={{ background: c }}>
-                    {String.fromCharCode(65 + i)}
-                  </div>
-                ))}
+                <div className="w-8 h-8 rounded-full border-2 border-white flex items-center justify-center text-white text-xs font-bold bg-indigo-600">A</div>
+                <div className="w-8 h-8 rounded-full border-2 border-white flex items-center justify-center text-white text-xs font-bold bg-scholarships">B</div>
+                <div className="w-8 h-8 rounded-full border-2 border-white flex items-center justify-center text-white text-xs font-bold bg-institutions">C</div>
               </div>
-              <span className="font-medium text-[#6B6B8A]">Trusted by students across Karnataka</span>
-              <span className="inline-flex items-center gap-1 px-2 py-0.5 bg-[#E8F5E9] text-[#2E7D32] text-xs font-semibold rounded-full border border-[#C8E6C9]">
-                ✓ NSS Verified
+              <span className="font-medium text-slate-600">Trusted by students across Karnataka</span>
+              <span className="inline-flex items-center gap-1 px-2 py-0.5 bg-green-50 text-green-700 text-xs font-bold rounded-full border border-green-200 uppercase tracking-wider">
+                ✓ Verified
               </span>
             </div>
           </div>
@@ -131,109 +116,95 @@ export const Home = () => {
           <div className="relative grid grid-cols-2 gap-4">
             {/* Card 1: Career Pathways */}
             <FloatingCard className="col-span-2 flex items-center gap-4">
-              <IconBox icon={<BookOpen className="w-5 h-5" />} color="#6C5CE7" bg="rgba(108,92,231,0.12)" />
+              <IconBox icon={<BookOpen className="w-5 h-5" />} colorClass="text-pathways" bgClass="bg-pathways-soft" />
               <div className="flex-grow">
-                <p className="font-bold text-[#1A1A2E] text-sm">Career Pathways</p>
-                <p className="text-xs text-[#8B8BAA]">Explore options after 10th & 12th</p>
+                <h4 className="text-sm mb-0">Career Pathways</h4>
+                <p className="text-xs text-slate-500">Explore options after 10th & 12th</p>
               </div>
               <div className="flex gap-2">
-                <IconBox icon={<GraduationCap className="w-4 h-4" />} color="#E91E8C" bg="rgba(233,30,140,0.12)" />
-                <IconBox icon={<Award className="w-4 h-4" />} color="#00B8A9" bg="rgba(0,184,169,0.12)" />
+                <IconBox icon={<GraduationCap className="w-4 h-4" />} colorClass="text-pathways" bgClass="bg-pathways-soft" />
+                <IconBox icon={<Route className="w-4 h-4" />} colorClass="text-pathways" bgClass="bg-pathways-soft" />
               </div>
             </FloatingCard>
 
             {/* Card 2: Scholarships */}
             <FloatingCard>
               <div className="flex items-center gap-2 mb-3">
-                <IconBox icon={<Award className="w-4 h-4" />} color="#00B8A9" bg="rgba(0,184,169,0.12)" />
+                <IconBox icon={<Award className="w-4 h-4" />} colorClass="text-scholarships" bgClass="bg-scholarships-soft" />
                 <div>
-                  <p className="font-bold text-[#1A1A2E] text-sm">Scholarships</p>
-                  <p className="text-[10px] text-[#8B8BAA]">Find financial aid opportunities</p>
+                  <h4 className="text-sm mb-0">Scholarships</h4>
+                  <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider">Financial Aid</p>
                 </div>
               </div>
-              <p className="text-2xl font-extrabold text-[#6C5CE7]" style={{ fontFamily: 'Plus Jakarta Sans' }}>
-                ₹ {stats.scholarships > 0 ? `${stats.scholarships}+` : '85+'}
+              <p className="text-2xl font-bold text-scholarships font-heading">
+                {stats.scholarships > 0 ? `${stats.scholarships}+` : '85+'}
               </p>
-              <p className="text-xs text-[#8B8BAA] mt-0.5">Total Scholarships Available</p>
+              <p className="text-xs text-slate-500 mt-1 font-medium">Available Programs</p>
             </FloatingCard>
 
             {/* Card 3: Institutions */}
             <FloatingCard>
               <div className="flex items-center gap-2 mb-3">
-                <IconBox icon={<Building2 className="w-4 h-4" />} color="#F7B731" bg="rgba(247,183,49,0.12)" />
+                <IconBox icon={<Building2 className="w-4 h-4" />} colorClass="text-institutions" bgClass="bg-institutions-soft" />
                 <div>
-                  <p className="font-bold text-[#1A1A2E] text-sm">Institutions</p>
-                  <p className="text-[10px] text-[#8B8BAA]">Discover colleges & institutes</p>
+                  <h4 className="text-sm mb-0">Institutions</h4>
+                  <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider">Colleges & ITIs</p>
                 </div>
               </div>
-              <p className="text-2xl font-extrabold text-[#F7B731]" style={{ fontFamily: 'Plus Jakarta Sans' }}>
-                {stats.colleges > 0 ? `${stats.colleges}+` : '20+'}
+              <p className="text-2xl font-bold text-institutions font-heading">
+                {stats.colleges > 0 ? `${stats.colleges}+` : '120+'}
               </p>
-              <p className="text-xs text-[#8B8BAA] mt-0.5">Verified Institutions</p>
+              <p className="text-xs text-slate-500 mt-1 font-medium">Verified Institutions</p>
             </FloatingCard>
 
             {/* Card 4: Government Schemes */}
             <FloatingCard className="col-span-2">
               <div className="flex items-center gap-3">
-                <IconBox icon={<Landmark className="w-5 h-5" />} color="#4A90D9" bg="rgba(74,144,217,0.12)" />
+                <IconBox icon={<Landmark className="w-5 h-5" />} colorClass="text-schemes" bgClass="bg-schemes-soft" />
                 <div className="flex-grow">
-                  <p className="font-bold text-[#1A1A2E] text-sm">Government Schemes</p>
-                  <p className="text-xs text-[#8B8BAA]">Explore govt. schemes & benefits</p>
+                  <h4 className="text-sm mb-0">Government Schemes</h4>
+                  <p className="text-xs text-slate-500">Explore govt. schemes & benefits</p>
                 </div>
-                <div>
-                  <p className="text-2xl font-extrabold text-[#4A90D9]" style={{ fontFamily: 'Plus Jakarta Sans' }}>
+                <div className="text-right">
+                  <p className="text-2xl font-bold text-schemes font-heading">
                     {stats.schemes > 0 ? `${stats.schemes}+` : '15+'}
                   </p>
-                  <p className="text-xs text-[#8B8BAA]">Active Schemes</p>
+                  <p className="text-xs text-slate-500 font-medium">Active Schemes</p>
                 </div>
               </div>
             </FloatingCard>
 
-            {/* Card 5: Search bar */}
-            <div
-              className="col-span-2 flex items-center gap-3 bg-white rounded-2xl px-4 py-3 border border-[#E8E4F8] shadow-card cursor-pointer group"
-              onClick={() => document.dispatchEvent(new KeyboardEvent('keydown', { key: 'k', ctrlKey: true }))}
-            >
-              <Search className="w-4 h-4 text-[#A78BFA]" />
-              <span className="flex-grow text-sm text-[#B0B0CC]">Search scholarships, colleges, courses...</span>
-              <button
-                className="px-4 py-1.5 rounded-lg text-white text-xs font-semibold"
-                style={{ background: 'linear-gradient(135deg,#6C5CE7,#A78BFA)' }}
-              >
-                Search
-              </button>
-            </div>
+
           </div>
         </div>
       </section>
 
       {/* ══ METRICS BAR ══ */}
-      <section className="bg-white border-y border-[#E8E4F8]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
-          <div className="flex flex-col sm:flex-row sm:items-center gap-6 sm:gap-0">
-            <div className="flex items-start gap-3 sm:pr-10 sm:border-r border-[#E8E4F8]">
-              <Activity className="w-5 h-5 text-[#6C5CE7] mt-0.5" />
+      <section className="bg-white border-y border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+          <div className="flex flex-col lg:flex-row lg:items-center gap-8 lg:gap-0">
+            <div className="flex items-start gap-3 lg:pr-10 lg:border-r border-slate-200 min-w-max">
+              <Activity className="w-5 h-5 text-indigo-600 mt-0.5" />
               <div>
-                <p className="text-xs font-bold uppercase tracking-widest text-[#6C5CE7]">Indexed Metrics</p>
-                <p className="text-xs text-[#8B8BAA]">Live data tracking</p>
-                <p className="text-[10px] text-[#B0B0CC]">Updated daily</p>
+                <p className="text-xs font-bold uppercase tracking-widest text-indigo-600 mb-0.5">Indexed Metrics</p>
+                <p className="text-sm font-medium text-slate-600">Live data tracking</p>
               </div>
             </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 sm:pl-10 w-full">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 lg:pl-10 w-full">
               {[
-                { icon: <Award className="w-5 h-5" />, color: '#6C5CE7', bg: 'rgba(108,92,231,0.1)', val: `${stats.scholarships || 85}+`, label: 'Scholarships' },
-                { icon: <Landmark className="w-5 h-5" />, color: '#00B8A9', bg: 'rgba(0,184,169,0.1)', val: `${stats.schemes || 15}+`, label: 'Government Schemes' },
-                { icon: <Building2 className="w-5 h-5" />, color: '#F7B731', bg: 'rgba(247,183,49,0.1)', val: `${stats.colleges || 120}+`, label: 'Colleges & Institutes' },
-                { icon: <Route className="w-5 h-5" />, color: '#4A90D9', bg: 'rgba(74,144,217,0.1)', val: '50+', label: 'Career Pathways' },
+                { icon: <Award className="w-5 h-5" />, colorClass: 'text-scholarships', bgClass: 'bg-scholarships-soft', val: `${stats.scholarships || 85}+`, label: 'Scholarships' },
+                { icon: <Landmark className="w-5 h-5" />, colorClass: 'text-schemes', bgClass: 'bg-schemes-soft', val: `${stats.schemes || 15}+`, label: 'Govt Schemes' },
+                { icon: <Building2 className="w-5 h-5" />, colorClass: 'text-institutions', bgClass: 'bg-institutions-soft', val: `${stats.colleges || 120}+`, label: 'Institutions' },
+                { icon: <Route className="w-5 h-5" />, colorClass: 'text-pathways', bgClass: 'bg-pathways-soft', val: '50+', label: 'Career Pathways' },
               ].map((m, i) => (
-                <div key={i} className="flex items-center gap-3">
-                  <div className="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0" style={{ background: m.bg, color: m.color }}>
+                <div key={i} className="flex items-center gap-4">
+                  <div className={`w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 ${m.bgClass} ${m.colorClass}`}>
                     {m.icon}
                   </div>
                   <div>
-                    <p className="text-xl font-extrabold text-[#1A1A2E] leading-tight" style={{ fontFamily: 'Plus Jakarta Sans' }}>{m.val}</p>
-                    <p className="text-xs text-[#8B8BAA] font-medium">{m.label}</p>
+                    <h3 className="text-xl mb-0">{m.val}</h3>
+                    <p className="text-xs text-slate-500 font-semibold uppercase tracking-wider">{m.label}</p>
                   </div>
                 </div>
               ))}
@@ -243,68 +214,64 @@ export const Home = () => {
       </section>
 
       {/* ══ BROWSE BY CATEGORY ══ */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="flex items-end justify-between mb-8">
+      <section className="section-spacing max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-end justify-between mb-10">
           <div>
-            <h2 className="text-2xl font-extrabold text-[#1A1A2E]" style={{ fontFamily: 'Plus Jakarta Sans' }}>Browse by Category</h2>
-            <p className="text-sm text-[#8B8BAA] mt-1">Find the right opportunities for your academic journey</p>
+            <h2>Browse by Category</h2>
+            <p>Find the right opportunities for your academic journey</p>
           </div>
           <Link
             to="/dashboard"
-            className="hidden sm:inline-flex items-center gap-1 text-sm font-semibold text-[#6C5CE7] hover:underline"
+            className="hidden sm:inline-flex items-center gap-1 text-sm font-bold text-indigo-600 hover:text-indigo-700 transition-colors"
           >
             View All Categories <ArrowUpRight className="w-4 h-4" />
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {categories.map((cat, i) => (
             <Link
               key={i}
               to={cat.href}
-              className="group bg-white rounded-2xl p-5 border border-[#E8E4F8] hover:border-[#6C5CE7] hover:shadow-elevated transition-all duration-200 flex items-start justify-between"
+              className="group bg-white rounded-2xl p-6 border border-slate-200 hover:border-indigo-600 shadow-sm hover:shadow-elevated transition-all duration-300 flex flex-col items-start justify-between min-h-[200px]"
             >
-              <div className="flex items-start gap-3 flex-grow">
-                <div className="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0 transition-transform group-hover:scale-110"
-                  style={{ background: cat.bg, color: cat.color }}>
-                  {cat.icon}
-                </div>
-                <div>
-                  <p className="font-bold text-[#1A1A2E] text-sm mb-1">{cat.title}</p>
-                  <p className="text-xs text-[#8B8BAA] leading-relaxed">{cat.desc}</p>
+              <div className={`w-12 h-12 rounded-xl flex items-center justify-center transition-transform duration-300 group-hover:scale-110 mb-6 ${cat.bgClass} ${cat.colorClass}`}>
+                {cat.icon}
+              </div>
+              <div className="w-full">
+                <h4 className="text-lg mb-2">{cat.title}</h4>
+                <p className="text-sm mb-4 line-clamp-2">{cat.desc}</p>
+                <div className="flex items-center text-sm font-bold text-indigo-600 group-hover:text-indigo-700">
+                  Explore <ChevronRight className="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform" />
                 </div>
               </div>
-              <ChevronRight className="w-4 h-4 text-[#C8C0E8] group-hover:text-[#6C5CE7] group-hover:translate-x-0.5 transition-all flex-shrink-0 mt-1" />
             </Link>
           ))}
         </div>
       </section>
 
       {/* ══ CTA SECTION ══ */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
-        <div
-          className="relative overflow-hidden rounded-3xl p-10 md:p-14 text-center"
-          style={{ background: 'linear-gradient(135deg, #6C5CE7 0%, #A78BFA 50%, #E91E8C 100%)' }}
-        >
-          {/* Decorative blobs */}
-          <div className="absolute top-0 right-0 w-64 h-64 rounded-full opacity-20"
-            style={{ background: 'radial-gradient(circle, #fff 0%, transparent 70%)', transform: 'translate(30%,-30%)' }} />
-          <div className="absolute bottom-0 left-0 w-48 h-48 rounded-full opacity-15"
-            style={{ background: 'radial-gradient(circle, #fff 0%, transparent 70%)', transform: 'translate(-30%,30%)' }} />
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-24">
+        <div className="relative overflow-hidden rounded-3xl p-12 lg:p-16 text-center bg-indigo-600 shadow-elevated">
+          {/* Decorative elements */}
+          <div className="absolute top-0 right-0 w-64 h-64 bg-indigo-500 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob" />
+          <div className="absolute bottom-0 left-0 w-64 h-64 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob animation-delay-2000" />
 
           <div className="relative z-10">
-            <p className="text-white/80 text-sm font-semibold uppercase tracking-widest mb-3">Career Evaluation Engine</p>
-            <h2 className="text-3xl md:text-4xl font-extrabold text-white mb-4" style={{ fontFamily: 'Plus Jakarta Sans' }}>
+            <span className="inline-block px-4 py-1.5 rounded-full bg-white/20 text-white text-xs font-bold uppercase tracking-widest mb-6 backdrop-blur-sm">
+              Career Evaluation Engine
+            </span>
+            <h2 className="text-4xl lg:text-5xl font-extrabold text-white mb-6 font-heading">
               Uncertain of your next step?
             </h2>
-            <p className="text-white/80 text-base mb-8 max-w-xl mx-auto leading-relaxed">
+            <p className="text-indigo-100 text-lg mb-10 max-w-2xl mx-auto leading-relaxed">
               Our rules-based decision engine maps your qualifications and interests to concrete academic roadmaps in under 2 minutes.
             </p>
             <Link
               to="/wizard"
-              className="inline-flex items-center gap-2 px-8 py-3.5 bg-white rounded-xl text-sm font-bold text-[#6C5CE7] hover:bg-[#F4F2FF] transition-all shadow-lg"
+              className="inline-flex items-center gap-2 px-8 py-4 bg-white text-indigo-600 hover:bg-slate-50 rounded-xl text-base font-bold transition-all shadow-lg hover:shadow-xl hover:-translate-y-1"
             >
-              Start Evaluation <ArrowRight className="w-4 h-4" />
+              Start Evaluation <ArrowRight className="w-5 h-5" />
             </Link>
           </div>
         </div>
