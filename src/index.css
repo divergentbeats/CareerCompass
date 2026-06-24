@@ -1,0 +1,93 @@
+@import 'tailwindcss';
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@theme {
+  --color-primary: #6C5CE7;
+  --color-primary-dark: #5A4BD1;
+  --color-primary-light: #A78BFA;
+  --color-accent-pink: #E91E8C;
+  --color-accent-teal: #00B8A9;
+  --color-accent-orange: #F7B731;
+  --color-accent-blue: #4A90D9;
+  --color-soft: #E8E4F8;
+  --color-bg: #F4F2FF;
+  --color-bg-card: #FFFFFF;
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased;
+    background-color: #F4F2FF;
+    color: #1A1A2E;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    @apply font-bold text-[#1A1A2E] tracking-tight;
+  }
+
+  h1 { @apply text-3xl md:text-4xl mb-4 leading-tight; }
+  h2 { @apply text-2xl md:text-3xl mb-3 leading-snug; }
+  h3 { @apply text-xl mb-2 leading-snug; }
+  h4 { @apply text-base mb-1; }
+
+  p {
+    @apply text-[#4A4A6A] leading-relaxed;
+  }
+}
+
+@utility border-soft {
+  border-color: #E8E4F8;
+}
+
+@utility shadow-subtle {
+  box-shadow: 0 1px 3px 0 rgba(108, 92, 231, 0.08), 0 1px 2px 0 rgba(108, 92, 231, 0.04);
+}
+
+@utility shadow-card {
+  box-shadow: 0 4px 24px 0 rgba(108, 92, 231, 0.10), 0 1px 4px 0 rgba(0,0,0,0.04);
+}
+
+@utility shadow-elevated {
+  box-shadow: 0 8px 40px 0 rgba(108, 92, 231, 0.18), 0 2px 8px 0 rgba(0,0,0,0.06);
+}
+
+@utility hover-card {
+  @apply hover:shadow-card hover:-translate-y-0.5 transition-all duration-200;
+}
+
+@utility hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility btn-primary {
+  @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-[#6C5CE7] hover:bg-[#5A4BD1] text-white rounded-xl font-semibold text-sm transition-all shadow-subtle cursor-pointer;
+}
+
+@utility btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-white hover:bg-[#F4F2FF] text-[#1A1A2E] border border-[#E8E4F8] rounded-xl font-semibold text-sm transition-all shadow-subtle cursor-pointer;
+}
+
+/* Gradient text utility */
+.text-gradient {
+  background: linear-gradient(135deg, #6C5CE7 0%, #E91E8C 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Card icon background utilities */
+.icon-purple { background: rgba(108, 92, 231, 0.12); color: #6C5CE7; }
+.icon-pink   { background: rgba(233, 30, 140, 0.12); color: #E91E8C; }
+.icon-teal   { background: rgba(0, 184, 169, 0.12);  color: #00B8A9; }
+.icon-orange { background: rgba(247, 183, 49, 0.12); color: #F7B731; }
+.icon-blue   { background: rgba(74, 144, 217, 0.12); color: #4A90D9; }

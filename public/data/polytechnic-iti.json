@@ -1,0 +1,128 @@
+[
+  {
+    "id": "poly-1",
+    "name": "Government Polytechnic, Bangalore",
+    "district": "Bangalore",
+    "type": "Govt",
+    "courses_offered": ["Computer Science", "Mechanical Engineering", "Civil Engineering", "Electronics & Communication"],
+    "website": "http://gptb.karnataka.gov.in",
+    "contact": "080-22340011"
+  },
+  {
+    "id": "poly-2",
+    "name": "Smt. L.V. Polytechnic, Hassan",
+    "district": "Hassan",
+    "type": "Govt",
+    "courses_offered": ["Mechanical Engineering", "Electrical & Electronics", "Civil Engineering"],
+    "website": "http://slvp.karnataka.gov.in",
+    "contact": "08172-268012"
+  },
+  {
+    "id": "poly-3",
+    "name": "Government Polytechnic, Mangalore",
+    "district": "Mangalore",
+    "type": "Govt",
+    "courses_offered": ["Chemical Engineering", "Computer Science", "Mechanical Engineering"],
+    "website": "http://gptm.karnataka.gov.in",
+    "contact": "0824-2211022"
+  },
+  {
+    "id": "poly-4",
+    "name": "MEI Polytechnic, Bangalore",
+    "district": "Bangalore",
+    "type": "Private",
+    "courses_offered": ["Electrical & Electronics", "Electronics & Communication", "Computer Science"],
+    "website": "http://meipolytechnic.com",
+    "contact": "080-23371661"
+  },
+  {
+    "id": "poly-5",
+    "name": "Government Polytechnic, Mysore",
+    "district": "Mysore",
+    "type": "Govt",
+    "courses_offered": ["Civil Engineering", "Mechanical Engineering", "Information Science"],
+    "website": "http://gptmys.karnataka.gov.in",
+    "contact": "0821-2443224"
+  },
+  {
+    "id": "poly-6",
+    "name": "Acharya Polytechnic, Bangalore",
+    "district": "Bangalore",
+    "type": "Private",
+    "courses_offered": ["Aeronautical Engineering", "Computer Science", "Mining Engineering"],
+    "website": "https://acharya.ac.in",
+    "contact": "080-23722222"
+  },
+  {
+    "id": "poly-7",
+    "name": "Government Polytechnic, Hubli",
+    "district": "Hubli",
+    "type": "Govt",
+    "courses_offered": ["Mechanical Engineering", "Electrical & Electronics", "Civil Engineering"],
+    "website": "http://gpthubli.karnataka.gov.in",
+    "contact": "0836-2372025"
+  },
+  {
+    "id": "poly-8",
+    "name": "Government Polytechnic, Belgaum",
+    "district": "Belgaum",
+    "type": "Govt",
+    "courses_offered": ["Civil Engineering", "Mechanical Engineering", "Commercial Practice"],
+    "website": "http://gptbelg.karnataka.gov.in",
+    "contact": "0831-2420055"
+  },
+  {
+    "id": "iti-1",
+    "name": "Government Industrial Training Institute (ITI), Bangalore",
+    "district": "Bangalore",
+    "type": "Govt",
+    "courses_offered": ["Electrician", "Fitter", "Welder", "Computer Operator (COPA)"],
+    "website": "http://det.karnataka.gov.in",
+    "contact": "080-22263435"
+  },
+  {
+    "id": "iti-2",
+    "name": "Government ITI, Mysore",
+    "district": "Mysore",
+    "type": "Govt",
+    "courses_offered": ["Electrician", "Fitter", "Diesel Mechanic"],
+    "website": "http://det.karnataka.gov.in",
+    "contact": "0821-2491234"
+  },
+  {
+    "id": "iti-3",
+    "name": "St. Aloysius Industrial Training Institute, Mangalore",
+    "district": "Mangalore",
+    "type": "Private",
+    "courses_offered": ["Motor Mechanic", "Electrician", "Refrigeration & AC Mech"],
+    "website": "http://staloysiusiti.edu.in",
+    "contact": "0824-2449710"
+  },
+  {
+    "id": "iti-4",
+    "name": "Government ITI, Mangalore",
+    "district": "Mangalore",
+    "type": "Govt",
+    "courses_offered": ["Fitter", "Welder", "Electronics Mechanic"],
+    "website": "http://det.karnataka.gov.in",
+    "contact": "0824-2211434"
+  },
+  {
+    "id": "iti-5",
+    "name": "Loyola ITI, Bangalore",
+    "district": "Bangalore",
+    "type": "Private",
+    "courses_offered": ["Electrician", "Fitter", "Electronics Mechanic"],
+    "website": "http://loyolaitibangalore.com",
+    "contact": "080-26581896"
+  },
+  {
+    "id": "iti-6",
+    "name": "Government ITI, Gulbarga",
+    "district": "Gulbarga",
+    "type": "Govt",
+    "courses_offered": ["Fitter", "Turner", "Welder"],
+    "website": "http://det.karnataka.gov.in",
+    "contact": "08472-221435"
+  }
+]

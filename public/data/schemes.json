@@ -1,0 +1,82 @@
+[
+  {
+    "id": "schm-1",
+    "name": "Vidyasiri Scheme (Free Hostel & Accommodation)",
+    "provider": "Department of Backward Classes Welfare, Karnataka",
+    "eligibility": "Students from backward classes pursuing post-matric courses without access to government hostels.",
+    "amount_benefits": "₹1500 per month for accommodation / boarding",
+    "deadline": "2026-09-30",
+    "application_link": "https://bcwd.karnataka.gov.in",
+    "tags": ["Welfare", "Accommodation", "Hostel"]
+  },
+  {
+    "id": "schm-2",
+    "name": "Prabuddha Scheme for Overseas Studies",
+    "provider": "Social Welfare Department, Karnataka",
+    "eligibility": "SC/ST students of Karnataka seeking admission to international universities for Master's or Ph.D.",
+    "amount_benefits": "Up to 100% funding for tuition fee & living expenses",
+    "deadline": "2026-11-15",
+    "application_link": "https://sw.kar.nic.in",
+    "tags": ["Overseas", "SC/ST", "Higher Education"]
+  },
+  {
+    "id": "schm-3",
+    "name": "Arivu Education Loan Scheme",
+    "provider": "Karnataka Minorities Development Corporation (KMDC)",
+    "eligibility": "Religious minority students pursuing professional courses (Engineering, Medical, Dental, MCA, MBA).",
+    "amount_benefits": "Education loan up to ₹3,000,000 at 2% service charge per annum",
+    "deadline": "2026-08-31",
+    "application_link": "https://kmdc.karnataka.gov.in/arivu",
+    "tags": ["Minority", "Loan", "Professional"]
+  },
+  {
+    "id": "schm-4",
+    "name": "Chief Minister's Raitha Vidya Nidhi Scheme",
+    "provider": "Department of Agriculture, Karnataka",
+    "eligibility": "Children of farmers pursuing higher education (PUC, ITI, Diploma, Degree, PG).",
+    "amount_benefits": "₹2,000 to ₹11,000 per year directly to bank account",
+    "deadline": "2026-10-31",
+    "application_link": "https://raitamitra.karnataka.gov.in",
+    "tags": ["Farmers", "Welfare", "Direct Benefit"]
+  },
+  {
+    "id": "schm-5",
+    "name": "Free Laptop Scheme for SC/ST Students",
+    "provider": "Department of Collegiate Education, Karnataka",
+    "eligibility": "SC/ST students studying in first-year Govt. First Grade Colleges, Engineering, and Medical colleges.",
+    "amount_benefits": "Free Laptop Distribution",
+    "deadline": "2026-07-31",
+    "application_link": "https://dce.karnataka.gov.in",
+    "tags": ["Laptop", "SC/ST", "Digital"]
+  },
+  {
+    "id": "schm-6",
+    "name": "Karmika Kalyana Mandali Educational Assistance",
+    "provider": "Karnataka Building & Other Construction Workers Welfare Board",
+    "eligibility": "Children of registered construction workers studying from 1st standard to Post Graduation.",
+    "amount_benefits": "₹3,000 to ₹60,000 annual educational assistance",
+    "deadline": "Ongoing",
+    "application_link": "https://kbocwwb.karnataka.gov.in",
+    "tags": ["Workers", "Welfare", "Assistance"]
+  },
+  {
+    "id": "schm-7",
+    "name": "Udaan Scheme for Girls",
+    "provider": "Central Board of Secondary Education (CBSE) / Govt of India",
+    "eligibility": "Girl students enrolled in Class 11 in PCM stream aiming for premier engineering colleges.",
+    "amount_benefits": "Free offline / online study material, tutorials, and mentoring for JEE.",
+    "deadline": "2026-08-15",
+    "application_link": "https://cbse.gov.in",
+    "tags": ["Girls", "Engineering", "Mentorship"]
+  },
+  {
+    "id": "schm-8",
+    "name": "National Means-cum-Merit Scholarship (NMMS)",
+    "provider": "Ministry of Education, Central Govt",
+    "eligibility": "Economically weaker section students who passed class 8th with 55% marks.",
+    "amount_benefits": "₹12,000 per annum during Classes 9 to 12",
+    "deadline": "2026-11-30",
+    "application_link": "https://scholarships.gov.in",
+    "tags": ["Merit", "Schooling", "Central"]
+  }
+]

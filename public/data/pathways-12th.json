@@ -1,0 +1,39 @@
+[
+  {
+    "id": "1",
+    "title": "B.E. / B.Tech",
+    "description": "Engineering Degree",
+    "duration": "4 Years",
+    "eligibility": "12th Science (PCM)",
+    "career_options": [
+      "Software Engineer",
+      "Civil Engineer"
+    ],
+    "next_steps_urls": []
+  },
+  {
+    "id": "2",
+    "title": "MBBS / BDS",
+    "description": "Medical Degree",
+    "duration": "5.5 Years",
+    "eligibility": "12th Science (PCB) + NEET",
+    "career_options": [
+      "Doctor",
+      "Dentist"
+    ],
+    "next_steps_urls": []
+  },
+  {
+    "id": "3",
+    "title": "B.Com / BBA",
+    "description": "Commerce & Management",
+    "duration": "3 Years",
+    "eligibility": "12th Commerce/Science",
+    "career_options": [
+      "Accountant",
+      "Manager",
+      "CA"
+    ],
+    "next_steps_urls": []
+  }
+]

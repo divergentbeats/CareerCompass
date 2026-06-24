@@ -1,0 +1,39 @@
+[
+  {
+    "id": "1",
+    "title": "PUC (Pre-University)",
+    "description": "2-year course (Science, Commerce, Arts)",
+    "duration": "2 Years",
+    "eligibility": "10th Pass",
+    "career_options": [
+      "Engineering",
+      "Medical",
+      "Degree"
+    ],
+    "next_steps_urls": []
+  },
+  {
+    "id": "2",
+    "title": "Diploma (Polytechnic)",
+    "description": "3-year engineering diploma",
+    "duration": "3 Years",
+    "eligibility": "10th Pass",
+    "career_options": [
+      "Junior Engineer",
+      "Lateral Entry to B.Tech"
+    ],
+    "next_steps_urls": []
+  },
+  {
+    "id": "3",
+    "title": "ITI (Industrial Training)",
+    "description": "Vocational training for technical trades",
+    "duration": "1-2 Years",
+    "eligibility": "10th Pass",
+    "career_options": [
+      "Technician",
+      "Mechanic"
+    ],
+    "next_steps_urls": []
+  }
+]
