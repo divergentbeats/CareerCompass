@@ -1,98 +1,215 @@
 [
   {
-    "id": "schm-pmkvy",
-    "name": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
-    "provider": "Ministry of Skill Development & Entrepreneurship",
-    "eligibility": "Any candidate of Indian nationality between 15-45 years of age. School/college dropouts or unemployed youth.",
-    "amount_benefits": "Free skill training, certification, and placement assistance.",
-    "deadline": "Rolling (No deadline)",
-    "application_link": "https://www.pmkvyofficial.org/",
+    "id": "schm-pm-yasasvi",
+    "name": "PM YASASVI Scheme",
+    "provider": "Ministry of Social Justice & Empowerment",
+    "category": "Education",
+    "targetBeneficiaries": "OBC, EBC and DNT Students",
+    "eligibility": "OBC/EBC/DNT students studying in Class 9 or 11 with family income below ₹2.5 Lakhs.",
+    "amount_benefits": "Scholarships up to ₹1,25,000 per annum at Top Class Schools.",
+    "deadline": "2026-08-31",
+    "application_link": "https://yet.nta.ac.in/",
     "tags": [
-      "Skill India",
-      "Training"
+      "Education",
+      "Scholarship",
+      "Welfare"
     ],
-    "benefits": "Free skill training & certification",
-    "applicationProcess": "Enroll at a nearby PMKVY Training Centre (TC) via official website.",
-    "officialWebsite": "https://www.pmkvyofficial.org/"
+    "benefits": "Comprehensive tuition and hostel fee coverage at selected top schools.",
+    "applicationProcess": "Apply online via the NTA portal for the YASASVI Entrance Test (YET).",
+    "officialWebsite": "https://socialjustice.gov.in",
+    "featured": true
   },
   {
-    "id": "schm-naps",
-    "name": "National Apprenticeship Promotion Scheme (NAPS)",
-    "provider": "Ministry of Skill Development & Entrepreneurship",
-    "eligibility": "Minimum 14 years of age. Pass in 5th to 12th standard, ITI, or Diploma depending on the trade.",
-    "amount_benefits": "Stipend support from Govt (25% of prescribed stipend subject to max Rs. 1500 per month).",
+    "id": "schm-pm-vidyalakshmi",
+    "name": "PM VIDYALAKSHMI Scheme",
+    "provider": "Ministry of Finance",
+    "category": "Education",
+    "targetBeneficiaries": "Students seeking Education Loans",
+    "eligibility": "Any Indian student seeking to pursue higher studies in India or abroad using a bank loan.",
+    "amount_benefits": "Single window portal for tracking education loan applications and interest subventions.",
     "deadline": "Rolling",
-    "application_link": "https://www.apprenticeshipindia.gov.in/",
+    "application_link": "https://www.vidyalakshmi.co.in/Students/",
     "tags": [
-      "Apprenticeship",
-      "Skill India"
+      "Education",
+      "Loan",
+      "Digital India"
     ],
-    "benefits": "Monthly Stipend and on-the-job training",
-    "applicationProcess": "Register on the Apprenticeship portal and apply for opportunities.",
-    "officialWebsite": "https://www.apprenticeshipindia.gov.in/"
+    "benefits": "Direct access to 40+ banks and 130+ loan schemes from one dashboard.",
+    "applicationProcess": "Register on the Vidya Lakshmi portal and fill out the Common Education Loan Application Form (CELAF).",
+    "officialWebsite": "https://www.vidyalakshmi.co.in",
+    "featured": true
   },
   {
     "id": "schm-nats",
     "name": "National Apprenticeship Training Scheme (NATS)",
     "provider": "Ministry of Education",
-    "eligibility": "Engineering/Technology graduates and diploma holders.",
-    "amount_benefits": "Monthly stipend of ₹9000 for Graduates and ₹8000 for Diploma holders during 1-year training.",
+    "category": "Employment & Skill",
+    "targetBeneficiaries": "Engineering Graduates & Diploma Holders",
+    "eligibility": "Fresh Engineering/Technology graduates and diploma holders.",
+    "amount_benefits": "Monthly stipend of ₹9000 (Graduates) and ₹8000 (Diploma) during 1-year training.",
     "deadline": "Rolling",
     "application_link": "https://nats.education.gov.in/",
     "tags": [
       "Apprenticeship",
       "Engineering"
     ],
-    "benefits": "₹8000-₹9000 monthly stipend during training",
+    "benefits": "On-the-job training in Central, State, and Private organizations with a guaranteed stipend.",
     "applicationProcess": "Enroll on the NATS web portal and attend selection drives.",
-    "officialWebsite": "https://nats.education.gov.in/"
+    "officialWebsite": "https://nats.education.gov.in/",
+    "featured": true
+  },
+  {
+    "id": "schm-naps",
+    "name": "National Apprenticeship Promotion Scheme (NAPS)",
+    "provider": "Ministry of Skill Development & Entrepreneurship",
+    "category": "Employment & Skill",
+    "targetBeneficiaries": "ITI pass-outs, 10th/12th pass students",
+    "eligibility": "Minimum 14 years of age. ITI pass outs, graduates, diploma holders, or freshers.",
+    "amount_benefits": "Govt shares 25% of prescribed stipend subject to max ₹1500 per month.",
+    "deadline": "Rolling",
+    "application_link": "https://www.apprenticeshipindia.gov.in/",
+    "tags": [
+      "Apprenticeship",
+      "Skill India",
+      "ITI"
+    ],
+    "benefits": "Earn while you learn with practical industry exposure.",
+    "applicationProcess": "Register as a candidate on the apprenticeship portal and apply to registered establishments.",
+    "officialWebsite": "https://www.apprenticeshipindia.gov.in/",
+    "featured": false
+  },
+  {
+    "id": "schm-pmkvy",
+    "name": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+    "provider": "Ministry of Skill Development",
+    "category": "Employment & Skill",
+    "targetBeneficiaries": "Unemployed youth and school dropouts",
+    "eligibility": "Any candidate of Indian nationality between 15-45 years of age.",
+    "amount_benefits": "Free skill training, certification, and placement assistance.",
+    "deadline": "Rolling",
+    "application_link": "https://www.pmkvyofficial.org/",
+    "tags": [
+      "Skill India",
+      "Training"
+    ],
+    "benefits": "Industry-relevant skill training to secure a better livelihood.",
+    "applicationProcess": "Enroll at a nearby PMKVY Training Centre (TC) via official website.",
+    "officialWebsite": "https://www.pmkvyofficial.org/",
+    "featured": false
   },
   {
     "id": "schm-ddugky",
     "name": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
     "provider": "Ministry of Rural Development",
-    "eligibility": "Rural youth from poor families in the age group of 15 to 35 years (upper age limit 45 for SC/ST/Women).",
-    "amount_benefits": "Free training, uniform, course material, and guaranteed placement for at least 70% trained candidates.",
+    "category": "Employment & Skill",
+    "targetBeneficiaries": "Rural youth from poor families",
+    "eligibility": "Rural youth in the age group of 15 to 35 years (upper age limit 45 for SC/ST/Women).",
+    "amount_benefits": "Free training, uniform, course material, and guaranteed placement.",
     "deadline": "Rolling",
     "application_link": "http://ddugky.gov.in/",
     "tags": [
       "Rural",
       "Skill India"
     ],
-    "benefits": "Free residential training & guaranteed placement",
+    "benefits": "Free residential training with assured placement for 70% of trained candidates.",
     "applicationProcess": "Find a local DDU-GKY mobilization camp or training center.",
-    "officialWebsite": "http://ddugky.gov.in/"
+    "officialWebsite": "http://ddugky.gov.in/",
+    "featured": false
   },
   {
-    "id": "schm-raitha",
-    "name": "Chief Minister's Raitha Vidya Nidhi",
-    "provider": "Department of Agriculture, Karnataka",
-    "eligibility": "Children of farmers pursuing higher education (PUC, ITI, Diploma, Degree, PG) in Karnataka.",
-    "amount_benefits": "Scholarship ranging from ₹2,000 to ₹11,000 per year directly credited to bank account.",
-    "deadline": "2026-10-31",
-    "application_link": "https://raitamitra.karnataka.gov.in",
+    "id": "schm-swayam",
+    "name": "SWAYAM Portal",
+    "provider": "Ministry of Education",
+    "category": "Education",
+    "targetBeneficiaries": "All students seeking MOOCs",
+    "eligibility": "Open to anyone, anywhere, anytime.",
+    "amount_benefits": "Free online courses from 9th grade till post-graduation.",
+    "deadline": "Rolling (Semester based enrollment)",
+    "application_link": "https://swayam.gov.in/",
     "tags": [
-      "Farmers",
-      "Karnataka"
+      "Digital India",
+      "Education"
     ],
-    "benefits": "₹2,000 - ₹11,000 per year",
-    "applicationProcess": "Apply via the State Scholarship Portal (SSP) using Farmer ID.",
-    "officialWebsite": "https://raitamitra.karnataka.gov.in"
+    "benefits": "High-quality video lectures, reading materials, and proctored exam certificates (for a small fee).",
+    "applicationProcess": "Register on the portal and enroll in available courses.",
+    "officialWebsite": "https://swayam.gov.in/",
+    "featured": true
   },
   {
-    "id": "schm-digital",
-    "name": "Digital India Internship Scheme",
-    "provider": "MeitY, Govt of India",
-    "eligibility": "Indian students pursuing B.E/B.Tech, ME/M.Tech/MCA/DoEACC B level in a recognized institution.",
-    "amount_benefits": "Token remuneration of ₹10,000 per month during internship (typically 2 months).",
-    "deadline": "Typically May/June each year",
-    "application_link": "https://meity.gov.in/internship-scheme",
+    "id": "schm-ndl",
+    "name": "National Digital Library of India (NDLI)",
+    "provider": "Ministry of Education (IIT Kharagpur)",
+    "category": "Education",
+    "targetBeneficiaries": "Students, Researchers, Professionals",
+    "eligibility": "Free access to all citizens.",
+    "amount_benefits": "Access to millions of books, articles, theses, and audio/video lectures.",
+    "deadline": "N/A",
+    "application_link": "https://ndl.iitkgp.ac.in/",
     "tags": [
-      "Internship",
-      "Digital India"
+      "Digital India",
+      "Library"
     ],
-    "benefits": "₹10,000 per month remuneration",
-    "applicationProcess": "Apply online when the call for internships is announced on the MeitY website.",
-    "officialWebsite": "https://meity.gov.in/"
+    "benefits": "Single window search facility for educational materials.",
+    "applicationProcess": "Sign up via the portal using email ID.",
+    "officialWebsite": "https://ndl.iitkgp.ac.in/",
+    "featured": false
+  },
+  {
+    "id": "schm-yuva-nidhi",
+    "name": "Yuva Nidhi Scheme",
+    "provider": "Government of Karnataka",
+    "category": "Karnataka",
+    "targetBeneficiaries": "Unemployed Graduates and Diploma Holders",
+    "eligibility": "Karnataka residents who passed their Degree/Diploma in 2023 and remain unemployed after 6 months.",
+    "amount_benefits": "₹3,000/month for graduates and ₹1,500/month for diploma holders.",
+    "deadline": "Rolling",
+    "application_link": "https://sevasindhugs.karnataka.gov.in/",
+    "tags": [
+      "Karnataka",
+      "Unemployment Allowance"
+    ],
+    "benefits": "Financial support for up to 2 years while searching for employment.",
+    "applicationProcess": "Apply via Seva Sindhu portal using Degree certificate and Aadhaar.",
+    "officialWebsite": "https://sevasindhugs.karnataka.gov.in/",
+    "featured": true
+  },
+  {
+    "id": "schm-ksdc",
+    "name": "Karnataka Skill Development Corporation (KSDC) Training",
+    "provider": "Skill Development Department, Karnataka",
+    "category": "Karnataka",
+    "targetBeneficiaries": "Youth seeking vocational skills",
+    "eligibility": "Varies by course (typically 10th/12th/ITI pass).",
+    "amount_benefits": "Subsidized or free short-term skill training in emerging tech and trades.",
+    "deadline": "Rolling",
+    "application_link": "https://www.kaushalkar.com/",
+    "tags": [
+      "Karnataka",
+      "Skill India"
+    ],
+    "benefits": "Industry-aligned skill training and placement support in state MSMEs.",
+    "applicationProcess": "Register on the Kaushalkar web portal.",
+    "officialWebsite": "https://www.kaushalkar.com/",
+    "featured": false
+  },
+  {
+    "id": "schm-student-bus",
+    "name": "KSRTC / BMTC Student Bus Pass Scheme",
+    "provider": "Transport Department, Karnataka",
+    "category": "Karnataka",
+    "targetBeneficiaries": "School & College Students",
+    "eligibility": "Any student enrolled in recognized schools/colleges in Karnataka.",
+    "amount_benefits": "Highly subsidized annual travel passes.",
+    "deadline": "Start of Academic Year",
+    "application_link": "https://sevasindhu.karnataka.gov.in/",
+    "tags": [
+      "Karnataka",
+      "Welfare",
+      "Transport"
+    ],
+    "benefits": "Unlimited travel between residence and institution routes.",
+    "applicationProcess": "Apply via Seva Sindhu portal with fee receipt and student ID.",
+    "officialWebsite": "https://ksrtc.in/",
+    "featured": false
   }
 ]

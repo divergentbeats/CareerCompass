@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Compass, Check, ArrowRight, RotateCcw, Award, Building2, BookOpen, AlertCircle, TrendingUp, CheckCircle2, Clock } from 'lucide-react';
-import { wizardQuestions, generateAnalysis, Recommendation } from '../data/wizardRules';
+import { wizardQuestions, generateAnalysis } from '../data/wizardRules';
 
 export const Wizard = () => {
   const navigate = useNavigate();
@@ -40,12 +40,12 @@ export const Wizard = () => {
 
     // Filter relevant colleges based on primary rec keywords
     const relevantColleges = colleges.filter(c => 
-      collegeKeywords.some(kw => c.type.includes(kw) || c.courses_offered.some((co: string) => co.includes(kw) || c.name.includes(kw)))
+      collegeKeywords.some(kw => c.type?.includes(kw) || c.courses_offered?.some((co: string) => co.includes(kw)) || c.name?.includes(kw))
     ).slice(0, 4);
 
     // Filter relevant scholarships
     const relevantScholarships = scholarships.filter(s => 
-      scholarshipKeywords.some(kw => s.category.includes(kw) || s.eligibilityChecklist.some((ec: string) => ec.includes(kw)))
+      scholarshipKeywords.some(kw => s.category?.includes(kw) || s.eligibilityChecklist?.some((ec: string) => ec.includes(kw)))
     ).slice(0, 3);
 
     return (
@@ -80,11 +80,23 @@ export const Wizard = () => {
                 <div key={idx} className="bg-white rounded-2xl p-6 md:p-8 border-2 border-indigo-100 shadow-card">
                   <div className="flex flex-col md:flex-row gap-8">
                     <div className="md:w-1/2 pr-0 md:pr-6 md:border-r border-slate-100">
-                      <span className="inline-block px-3 py-1 bg-indigo-600 text-white text-[10px] font-bold rounded-full uppercase tracking-wider mb-4">
-                        Top Match {idx + 1}
-                      </span>
+                      <div className="flex items-center justify-between mb-4">
+                        <span className="inline-block px-3 py-1 bg-indigo-600 text-white text-[10px] font-bold rounded-full uppercase tracking-wider">
+                          Top Match {idx + 1}
+                        </span>
+                        <span className={`text-sm font-bold ${rec.matchPercentage >= 80 ? 'text-green-600' : 'text-amber-500'}`}>
+                          {rec.matchPercentage}% Match
+                        </span>
+                      </div>
                       <h3 className="text-xl mb-3 text-slate-900">{rec.title}</h3>
-                      <p className="text-slate-600 text-sm mb-6">{rec.description}</p>
+                      <p className="text-slate-600 text-sm mb-4">{rec.description}</p>
+                      
+                      <div className="bg-indigo-50/50 p-4 rounded-xl border border-indigo-100 mb-6">
+                        <p className="text-xs text-indigo-900 leading-relaxed font-medium">
+                          <strong className="text-indigo-700 block mb-1">Why this match?</strong>
+                          {rec.dynamicReasoning}
+                        </p>
+                      </div>
                       
                       <h4 className="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-3">Career Outlook</h4>
                       <div className="grid grid-cols-2 gap-4">

@@ -10,6 +10,7 @@ interface Scheme {
   deadline: string;
   application_link: string;
   tags: string[];
+  featured?: boolean;
 }
 
 export const Schemes = () => {
@@ -83,6 +84,29 @@ export const Schemes = () => {
             </button>
           </div>
         </div>
+
+        {/* Featured Section */}
+        {schemes.filter(s => s.featured).length > 0 && !searchQuery && filter === 'All' && !showBookmarkedOnly && (
+          <div className="mb-10">
+            <h2 className="text-xl font-bold text-slate-900 mb-4 flex items-center gap-2"><Landmark className="w-5 h-5 text-schemes" /> Featured Government Schemes</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {schemes.filter(s => s.featured).slice(0, 2).map(scheme => (
+                <div key={scheme.id} className="bg-schemes text-white p-6 rounded-3xl relative overflow-hidden group shadow-card">
+                  <div className="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-bl-full -mr-12 -mt-12 transition-transform group-hover:scale-110" />
+                  <div className="relative z-10">
+                    <span className="text-[10px] font-bold px-2 py-1 bg-white/20 rounded-full uppercase tracking-wider mb-3 inline-block">{scheme.provider.split(',')[0]}</span>
+                    <h3 className="font-bold text-xl mb-2">{scheme.name}</h3>
+                    <p className="text-white/80 text-sm mb-4 line-clamp-2">{scheme.eligibility}</p>
+                    <div className="flex items-center justify-between">
+                      <span className="text-sm font-semibold bg-white/20 inline-block px-3 py-1.5 rounded-lg">{scheme.amount_benefits}</span>
+                      <a href={scheme.application_link} target="_blank" rel="noopener noreferrer" className="bg-white text-schemes text-xs font-bold px-4 py-2 rounded-xl hover:bg-slate-50 transition-colors">Apply Now</a>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
 
         {/* Search & Tags Filter Panel */}
         <div className="bg-white p-6 rounded-3xl border border-slate-200 shadow-card mb-8 space-y-4">

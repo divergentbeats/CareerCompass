@@ -6,7 +6,7 @@ interface Scholarship {
   educationLevel: string; incomeLimit: string; incomeValue: number; gender: string;
   type: string; amountValue: number; amount_benefits: string; deadline: string;
   applicationMode: string; lastUpdated: string; eligibilityChecklist: string[];
-  description: string; application_link: string;
+  description: string; application_link: string; featured?: boolean;
 }
 
 export const Scholarships = () => {
@@ -83,6 +83,25 @@ export const Scholarships = () => {
             Bookmarked ({bookmarks.length})
           </button>
         </div>
+
+        {/* Featured Section */}
+        {!loading && scholarships.filter(s => s.featured).length > 0 && !searchQuery && categoryFilter === 'All' && !showBookmarkedOnly && (
+          <div className="mb-10">
+            <h2 className="text-xl font-bold text-slate-900 mb-4 flex items-center gap-2"><Award className="w-5 h-5 text-indigo-600" /> Featured Opportunities</h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              {scholarships.filter(s => s.featured).slice(0, 3).map(s => (
+                <div key={s.id} onClick={() => setSelectedScholarship(s)} className="bg-indigo-600 text-white p-5 rounded-2xl cursor-pointer hover:bg-indigo-700 transition-colors shadow-card">
+                  <div className="flex justify-between items-start mb-2">
+                    <span className="text-[10px] font-bold px-2 py-1 bg-white/20 rounded-full uppercase">{s.provider}</span>
+                  </div>
+                  <h3 className="font-bold text-lg mb-1">{s.name}</h3>
+                  <p className="text-indigo-100 text-sm mb-4 line-clamp-2">{s.description}</p>
+                  <p className="text-xs font-semibold bg-white/10 inline-block px-2 py-1 rounded-md">{s.amount_benefits}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
 
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
           {/* Filters */}
