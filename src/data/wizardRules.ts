@@ -14,16 +14,6 @@ export const wizardQuestions: WizardQuestion[] = [
     ]
   },
   {
-    id: 'performance',
-    question: "What is your approximate academic performance?",
-    options: [
-      { id: 'below60', label: 'Below 60%' },
-      { id: '60_75', label: '60% - 75%' },
-      { id: '75_90', label: '75% - 90%' },
-      { id: 'above90', label: '90% and Above' }
-    ]
-  },
-  {
     id: 'domain_interest',
     question: "Which primary field interests you the most?",
     options: [
@@ -36,8 +26,29 @@ export const wizardQuestions: WizardQuestion[] = [
     ]
   },
   {
+    id: 'educational_route',
+    question: "What is your preferred educational route after 10th?",
+    options: [
+      { id: 'puc_science', label: 'PUC Science (PCM/PCB)' },
+      { id: 'puc_commerce', label: 'PUC Commerce' },
+      { id: 'puc_arts', label: 'PUC Arts' },
+      { id: 'diploma', label: 'Diploma (Polytechnic)' },
+      { id: 'iti', label: 'ITI / Vocational' }
+    ]
+  },
+  {
+    id: 'study_pref',
+    question: "What is your preferred final qualification?",
+    options: [
+      { id: 'degree4', label: 'Professional Degree (4+ Years)' },
+      { id: 'degree3', label: 'Bachelor\'s Degree (3 Years)' },
+      { id: 'diploma_final', label: 'Diploma (2-3 Years)' },
+      { id: 'vocational', label: 'Vocational/ITI (< 2 Years)' }
+    ]
+  },
+  {
     id: 'career_pref',
-    question: "What is your primary career preference?",
+    question: "What is your primary career priority?",
     options: [
       { id: 'salary', label: 'High Earning Potential' },
       { id: 'govt', label: 'Government & Public Service' },
@@ -45,16 +56,6 @@ export const wizardQuestions: WizardQuestion[] = [
       { id: 'stability', label: 'Job Stability & Security' },
       { id: 'research', label: 'Research & Innovation' },
       { id: 'fast', label: 'Fast Employment / Skill Based' }
-    ]
-  },
-  {
-    id: 'study_pref',
-    question: "What type of study pathway do you prefer?",
-    options: [
-      { id: 'degree4', label: 'Professional Degree (4+ Years)' },
-      { id: 'degree3', label: 'Bachelor\'s Degree (3 Years)' },
-      { id: 'diploma', label: 'Diploma (2-3 Years)' },
-      { id: 'vocational', label: 'Vocational/ITI (< 2 Years)' }
     ]
   }
 ];
@@ -65,7 +66,8 @@ export interface Pathway {
   description: string;
   educationLevel: string;
   duration: string;
-  eligibility: string[]; // e.g., ['10th', '12th']
+  eligibility: string[]; 
+  requiredRoutes: string[]; // ['puc_science', 'diploma']
   entranceExams: string[];
   outcomes: string;
   salary: string;
@@ -93,56 +95,40 @@ export const domainCatalogues: Record<string, DomainCatalogue> = {
         id: 'cs_btech',
         title: 'B.E. / B.Tech in Computer Science',
         description: 'Core 4-year degree focusing on software engineering, algorithms, and systems design.',
-        educationLevel: 'Degree',
+        educationLevel: 'Degree4',
         duration: '4 Years',
-        eligibility: ['12th'],
+        eligibility: ['10th', '12th'],
+        requiredRoutes: ['puc_science'],
         entranceExams: ['KCET', 'COMEDK UGET', 'JEE Main'],
         outcomes: 'Software Engineer, Systems Architect',
         salary: '₹5L - ₹20L+',
         roadmap: [
-          { step: 'Year 1', desc: 'Core Engineering Mathematics & Basic Sciences' },
-          { step: 'Year 2', desc: 'Data Structures, Algorithms & Web Basics' },
-          { step: 'Year 3', desc: 'Advanced Computing, Internships' },
-          { step: 'Year 4', desc: 'Final Project, Campus Placement' }
+          { step: '10th', desc: 'Complete 10th Standard' },
+          { step: 'PUC Science', desc: 'Physics, Chemistry, Maths (PCM)' },
+          { step: 'Entrance', desc: 'KCET / JEE Main' },
+          { step: 'B.E. Degree', desc: '4-Year Engineering Program' },
+          { step: 'Career', desc: 'Software Engineer / Developer' }
         ],
         collegeKeywords: ['Engineering', 'Institute of Technology', 'Computer Science'],
         scholarshipKeywords: ['Merit', 'Tech', 'Engineering'],
         prefMatch: { study_pref: ['degree4'], career_pref: ['salary', 'stability'] }
       },
       {
-        id: 'ai_btech',
-        title: 'B.E. / B.Tech in Artificial Intelligence & ML',
-        description: 'Specialized 4-year degree focusing on neural networks, machine learning, and data science.',
-        educationLevel: 'Degree',
-        duration: '4 Years',
-        eligibility: ['12th'],
-        entranceExams: ['KCET', 'COMEDK UGET', 'JEE Main'],
-        outcomes: 'ML Engineer, AI Researcher, Data Scientist',
-        salary: '₹8L - ₹25L+',
-        roadmap: [
-          { step: 'Year 1', desc: 'Mathematics & Programming Fundamentals' },
-          { step: 'Year 2', desc: 'Statistics, Probabilities, Database Management' },
-          { step: 'Year 3', desc: 'Machine Learning Models, Deep Learning' },
-          { step: 'Year 4', desc: 'AI Capstone Project, Internships' }
-        ],
-        collegeKeywords: ['Engineering', 'Institute of Technology'],
-        scholarshipKeywords: ['Merit', 'Tech', 'Engineering'],
-        prefMatch: { study_pref: ['degree4'], career_pref: ['salary', 'research'] }
-      },
-      {
         id: 'bca',
         title: 'Bachelor of Computer Applications (BCA)',
         description: '3-year undergraduate degree focusing on application development and IT management.',
-        educationLevel: 'Degree',
+        educationLevel: 'Degree3',
         duration: '3 Years',
-        eligibility: ['12th'],
+        eligibility: ['10th', '12th'],
+        requiredRoutes: ['puc_science', 'puc_commerce', 'puc_arts'],
         entranceExams: ['University Entrance'],
         outcomes: 'Web Developer, Systems Analyst, IT Support',
         salary: '₹3L - ₹7L',
         roadmap: [
-          { step: 'Year 1', desc: 'C Programming & IT Fundamentals' },
-          { step: 'Year 2', desc: 'Web Tech, Java, DBMS' },
-          { step: 'Year 3', desc: 'Software Engineering & Project' }
+          { step: '10th', desc: 'Complete 10th Standard' },
+          { step: 'PUC', desc: 'Any Stream (Science/Commerce/Arts)' },
+          { step: 'Degree', desc: '3-Year BCA Program' },
+          { step: 'Career', desc: 'Web Developer / IT Analyst' }
         ],
         collegeKeywords: ['Arts & Science', 'Degree College', 'Computer Applications'],
         scholarshipKeywords: ['General', 'Merit'],
@@ -150,40 +136,23 @@ export const domainCatalogues: Record<string, DomainCatalogue> = {
       },
       {
         id: 'cs_diploma',
-        title: 'Diploma in Computer Science & Engineering',
+        title: 'Diploma in Computer Science',
         description: '3-year technical diploma after 10th focusing on practical programming and hardware basics.',
         educationLevel: 'Diploma',
         duration: '3 Years',
         eligibility: ['10th'],
+        requiredRoutes: ['diploma'],
         entranceExams: ['State Polytechnic Entrance'],
         outcomes: 'Junior Programmer, IT Technician',
         salary: '₹2.5L - ₹5L',
         roadmap: [
-          { step: 'Year 1', desc: 'Basic Sciences & Computer Fundamentals' },
-          { step: 'Year 2', desc: 'Core Programming Languages' },
-          { step: 'Year 3', desc: 'Industrial Training & Project' }
+          { step: '10th', desc: 'Complete 10th Standard' },
+          { step: 'Diploma', desc: '3-Year Polytechnic in CS' },
+          { step: 'Career/Higher Ed', desc: 'Junior Dev OR Lateral B.Tech' }
         ],
         collegeKeywords: ['Polytechnic', 'Technology'],
         scholarshipKeywords: ['Welfare', 'OBC', 'Minority'],
-        prefMatch: { study_pref: ['diploma'], career_pref: ['fast', 'govt'] }
-      },
-      {
-        id: 'copa_iti',
-        title: 'ITI Computer Operator & Programming Assistant (COPA)',
-        description: '1-year vocational training program focusing on basic office automation, data entry, and networking.',
-        educationLevel: 'Vocational',
-        duration: '1 Year',
-        eligibility: ['10th'],
-        entranceExams: ['Direct Admission / Merit'],
-        outcomes: 'Computer Operator, Data Entry Assistant',
-        salary: '₹1.5L - ₹3L',
-        roadmap: [
-          { step: 'Months 1-6', desc: 'Hardware Basics & OS Installation' },
-          { step: 'Months 6-12', desc: 'Office Automation & Networking' }
-        ],
-        collegeKeywords: ['ITI', 'Industrial Training'],
-        scholarshipKeywords: ['Welfare', 'SC/ST', 'Vocational'],
-        prefMatch: { study_pref: ['vocational'], career_pref: ['fast', 'govt'] }
+        prefMatch: { study_pref: ['diploma_final'], career_pref: ['fast', 'govt'] }
       }
     ]
   },
@@ -195,61 +164,23 @@ export const domainCatalogues: Record<string, DomainCatalogue> = {
         id: 'mech_btech',
         title: 'B.E. / B.Tech in Mechanical Engineering',
         description: 'Core 4-year degree covering thermodynamics, fluid mechanics, and machinery design.',
-        educationLevel: 'Degree',
+        educationLevel: 'Degree4',
         duration: '4 Years',
-        eligibility: ['12th'],
+        eligibility: ['10th', '12th'],
+        requiredRoutes: ['puc_science'],
         entranceExams: ['KCET', 'COMEDK UGET', 'JEE Main'],
         outcomes: 'Mechanical Engineer, Design Engineer',
         salary: '₹4L - ₹12L',
         roadmap: [
-          { step: 'Year 1', desc: 'Engineering Mathematics & Basic Sciences' },
-          { step: 'Year 2', desc: 'Thermodynamics & Material Science' },
-          { step: 'Year 3', desc: 'Fluid Mechanics & Machine Design' },
-          { step: 'Year 4', desc: 'Major Project & Campus Placement' }
+          { step: '10th', desc: 'Complete 10th Standard' },
+          { step: 'PUC Science', desc: 'Physics, Chemistry, Maths (PCM)' },
+          { step: 'Entrance', desc: 'KCET / JEE Main' },
+          { step: 'B.E. Degree', desc: '4-Year Mechanical Program' },
+          { step: 'Career', desc: 'Mechanical/Design Engineer' }
         ],
         collegeKeywords: ['Engineering', 'Institute of Technology', 'Mechanical'],
         scholarshipKeywords: ['Merit', 'Engineering'],
         prefMatch: { study_pref: ['degree4'], career_pref: ['stability', 'govt'] }
-      },
-      {
-        id: 'auto_btech',
-        title: 'B.E. / B.Tech in Automobile Engineering',
-        description: 'Specialized 4-year degree focusing on vehicle dynamics, engine design, and automotive electronics.',
-        educationLevel: 'Degree',
-        duration: '4 Years',
-        eligibility: ['12th'],
-        entranceExams: ['KCET', 'COMEDK UGET'],
-        outcomes: 'Automotive Engineer, R&D Engineer',
-        salary: '₹4L - ₹14L',
-        roadmap: [
-          { step: 'Year 1', desc: 'Engineering Mathematics & Physics' },
-          { step: 'Year 2', desc: 'Automotive Engines & Chassis' },
-          { step: 'Year 3', desc: 'Vehicle Dynamics & EV Technology' },
-          { step: 'Year 4', desc: 'Industry Internship & Final Project' }
-        ],
-        collegeKeywords: ['Engineering', 'Institute of Technology'],
-        scholarshipKeywords: ['Merit', 'Engineering'],
-        prefMatch: { study_pref: ['degree4'], career_pref: ['salary', 'research'] }
-      },
-      {
-        id: 'mechatronics_btech',
-        title: 'B.E. / B.Tech in Mechatronics',
-        description: 'Interdisciplinary field combining mechanical engineering, electronics, and computer science.',
-        educationLevel: 'Degree',
-        duration: '4 Years',
-        eligibility: ['12th'],
-        entranceExams: ['KCET', 'COMEDK UGET'],
-        outcomes: 'Robotics Engineer, Automation Specialist',
-        salary: '₹5L - ₹15L',
-        roadmap: [
-          { step: 'Year 1', desc: 'Basic Electrical & Mechanical Principles' },
-          { step: 'Year 2', desc: 'Sensors, Actuators & Microcontrollers' },
-          { step: 'Year 3', desc: 'Robotics & Control Systems' },
-          { step: 'Year 4', desc: 'Automation Capstone Project' }
-        ],
-        collegeKeywords: ['Engineering', 'Institute of Technology'],
-        scholarshipKeywords: ['Merit', 'Engineering', 'Tech'],
-        prefMatch: { study_pref: ['degree4'], career_pref: ['salary', 'research'] }
       },
       {
         id: 'mech_diploma',
@@ -258,17 +189,18 @@ export const domainCatalogues: Record<string, DomainCatalogue> = {
         educationLevel: 'Diploma',
         duration: '3 Years',
         eligibility: ['10th'],
+        requiredRoutes: ['diploma'],
         entranceExams: ['State Polytechnic Entrance'],
         outcomes: 'Junior Engineer, Draftsman, CNC Operator',
         salary: '₹2L - ₹4.5L',
         roadmap: [
-          { step: 'Year 1', desc: 'Applied Science & Math' },
-          { step: 'Year 2', desc: 'Machine Drawing & Workshop Practice' },
-          { step: 'Year 3', desc: 'Industrial Training' }
+          { step: '10th', desc: 'Complete 10th Standard' },
+          { step: 'Diploma', desc: '3-Year Polytechnic in Mechanical' },
+          { step: 'Career/Higher Ed', desc: 'Junior Engineer OR Lateral B.Tech' }
         ],
         collegeKeywords: ['Polytechnic', 'Technology'],
         scholarshipKeywords: ['Welfare', 'OBC', 'Minority'],
-        prefMatch: { study_pref: ['diploma'], career_pref: ['fast', 'govt'] }
+        prefMatch: { study_pref: ['diploma_final'], career_pref: ['fast', 'govt'] }
       },
       {
         id: 'fitter_iti',
@@ -277,12 +209,14 @@ export const domainCatalogues: Record<string, DomainCatalogue> = {
         educationLevel: 'Vocational',
         duration: '1-2 Years',
         eligibility: ['10th'],
+        requiredRoutes: ['iti'],
         entranceExams: ['Direct Admission / Merit'],
         outcomes: 'Fitter, Machinist, Railway Technician',
         salary: '₹2L - ₹4L',
         roadmap: [
-          { step: 'Year 1', desc: 'Trade Theory & Basic Workshop' },
-          { step: 'Year 2', desc: 'Advanced Practical Skills & Apprenticeship' }
+          { step: '10th', desc: 'Complete 10th Standard' },
+          { step: 'ITI', desc: '1-2 Year Vocational Training' },
+          { step: 'Career', desc: 'Technician / Fitter' }
         ],
         collegeKeywords: ['ITI', 'Industrial Training'],
         scholarshipKeywords: ['Welfare', 'SC/ST', 'Vocational'],
@@ -298,96 +232,43 @@ export const domainCatalogues: Record<string, DomainCatalogue> = {
         id: 'mbbs',
         title: 'MBBS (Bachelor of Medicine and Bachelor of Surgery)',
         description: 'Comprehensive 5.5-year medical degree to become a licensed physician.',
-        educationLevel: 'Degree',
+        educationLevel: 'Degree4',
         duration: '5.5 Years',
-        eligibility: ['12th'],
+        eligibility: ['10th', '12th'],
+        requiredRoutes: ['puc_science'],
         entranceExams: ['NEET UG'],
-        outcomes: 'Doctor, Medical Officer, Surgeon (Post-Grad)',
+        outcomes: 'Doctor, Medical Officer, Surgeon',
         salary: '₹8L - ₹25L+',
         roadmap: [
-          { step: 'Year 1-2', desc: 'Pre-clinical & Para-clinical Subjects' },
-          { step: 'Year 3-4', desc: 'Clinical Postings & Advanced Studies' },
-          { step: 'Year 5', desc: 'Final Exams & 1-Year Mandatory Internship' }
+          { step: '10th', desc: 'Complete 10th Standard' },
+          { step: 'PUC Science', desc: 'Physics, Chemistry, Biology (PCB)' },
+          { step: 'Entrance', desc: 'NEET UG' },
+          { step: 'Degree', desc: '5.5 Year MBBS' },
+          { step: 'Career', desc: 'Licensed Medical Doctor' }
         ],
         collegeKeywords: ['Medical', 'Health', 'Institute of Medical Sciences'],
         scholarshipKeywords: ['Medical', 'Merit'],
         prefMatch: { study_pref: ['degree4'], career_pref: ['salary', 'stability'] }
       },
       {
-        id: 'bds',
-        title: 'BDS (Bachelor of Dental Surgery)',
-        description: '4-year degree (plus 1-year internship) focused on dentistry and oral health.',
-        educationLevel: 'Degree',
-        duration: '5 Years',
-        eligibility: ['12th'],
-        entranceExams: ['NEET UG'],
-        outcomes: 'Dentist, Dental Surgeon',
-        salary: '₹5L - ₹15L',
-        roadmap: [
-          { step: 'Year 1-2', desc: 'Basic Medical & Dental Sciences' },
-          { step: 'Year 3-4', desc: 'Clinical Dentistry & Patient Care' },
-          { step: 'Year 5', desc: '1-Year Rotatory Internship' }
-        ],
-        collegeKeywords: ['Dental', 'Medical', 'Health'],
-        scholarshipKeywords: ['Medical', 'Merit'],
-        prefMatch: { study_pref: ['degree4'], career_pref: ['entrepreneur', 'stability'] }
-      },
-      {
-        id: 'bpharm',
-        title: 'Bachelor of Pharmacy (B.Pharm)',
-        description: '4-year degree focusing on drugs, medications, formulation, and pharmaceutical sciences.',
-        educationLevel: 'Degree',
-        duration: '4 Years',
-        eligibility: ['12th'],
-        entranceExams: ['KCET'],
-        outcomes: 'Pharmacist, Drug Inspector, R&D Scientist',
-        salary: '₹3L - ₹10L',
-        roadmap: [
-          { step: 'Year 1-2', desc: 'Pharmaceutical Chemistry & Anatomy' },
-          { step: 'Year 3', desc: 'Pharmacology & Formulation' },
-          { step: 'Year 4', desc: 'Clinical Pharmacy & Industrial Training' }
-        ],
-        collegeKeywords: ['Pharmacy', 'Medical', 'Health'],
-        scholarshipKeywords: ['Medical', 'Science'],
-        prefMatch: { study_pref: ['degree4'], career_pref: ['stability', 'research'] }
-      },
-      {
-        id: 'bscnursing',
-        title: 'B.Sc Nursing',
-        description: '4-year professional degree in clinical nursing and patient care.',
-        educationLevel: 'Degree',
-        duration: '4 Years',
-        eligibility: ['12th'],
-        entranceExams: ['KCET', 'University Exams'],
-        outcomes: 'Staff Nurse, Nursing Superintendent',
-        salary: '₹3L - ₹8L',
-        roadmap: [
-          { step: 'Year 1', desc: 'Fundamentals of Nursing & Anatomy' },
-          { step: 'Year 2-3', desc: 'Medical-Surgical, Pediatric & Psych Nursing' },
-          { step: 'Year 4', desc: 'Community Health & 6-Month Internship' }
-        ],
-        collegeKeywords: ['Nursing', 'Medical', 'Health'],
-        scholarshipKeywords: ['Welfare', 'Medical', 'Minority'],
-        prefMatch: { study_pref: ['degree4'], career_pref: ['stability', 'govt'] }
-      },
-      {
         id: 'dmlt',
-        title: 'Diploma in Medical Laboratory Technology (DMLT)',
+        title: 'Diploma in Medical Laboratory Technology',
         description: '2 to 3-year diploma training students in conducting diagnostic and pathological tests.',
         educationLevel: 'Diploma',
-        duration: '2-3 Years',
-        eligibility: ['10th', '12th'],
+        duration: '3 Years',
+        eligibility: ['10th'],
+        requiredRoutes: ['diploma'],
         entranceExams: ['Merit Based'],
         outcomes: 'Lab Technician, Pathology Assistant',
         salary: '₹2L - ₹4L',
         roadmap: [
-          { step: 'Year 1', desc: 'Basic Anatomy & Biochemistry' },
-          { step: 'Year 2', desc: 'Microbiology & Pathology' },
-          { step: 'Year 3', desc: 'Hospital Internship / Lab Practice' }
+          { step: '10th', desc: 'Complete 10th Standard' },
+          { step: 'Diploma', desc: '3-Year Paramedical Diploma' },
+          { step: 'Career', desc: 'Lab Technician' }
         ],
         collegeKeywords: ['Medical', 'Paramedical', 'Health'],
         scholarshipKeywords: ['Welfare', 'OBC', 'Vocational'],
-        prefMatch: { study_pref: ['diploma'], career_pref: ['fast', 'stability'] }
+        prefMatch: { study_pref: ['diploma_final'], career_pref: ['fast', 'stability'] }
       }
     ]
   },
@@ -396,62 +277,25 @@ export const domainCatalogues: Record<string, DomainCatalogue> = {
     domainName: 'Commerce, Finance & Business',
     pathways: [
       {
-        id: 'ca',
-        title: 'Chartered Accountancy (CA)',
-        description: 'Prestigious professional accounting qualification awarded by ICAI.',
-        educationLevel: 'Professional',
-        duration: '4.5-5 Years',
-        eligibility: ['12th'],
-        entranceExams: ['CA Foundation'],
-        outcomes: 'Chartered Accountant, Auditor, Tax Consultant',
-        salary: '₹8L - ₹15L+',
-        roadmap: [
-          { step: 'Step 1', desc: 'Clear CA Foundation' },
-          { step: 'Step 2', desc: 'Clear CA Intermediate' },
-          { step: 'Step 3', desc: '3-Year Articleship Training' },
-          { step: 'Step 4', desc: 'Clear CA Final Exam' }
-        ],
-        collegeKeywords: ['Commerce', 'ICAI Chapter', 'Finance'],
-        scholarshipKeywords: ['Commerce', 'Merit'],
-        prefMatch: { study_pref: ['degree4', 'degree3'], career_pref: ['salary', 'entrepreneur'] }
-      },
-      {
         id: 'bcom',
-        title: 'Bachelor of Commerce (B.Com)',
-        description: 'Core 3-year degree focusing on accounting, taxation, and business laws.',
-        educationLevel: 'Degree',
+        title: 'Bachelor of Commerce (B.Com) / CA',
+        description: 'Core 3-year degree focusing on accounting, taxation, and business laws, often paired with CA.',
+        educationLevel: 'Degree3',
         duration: '3 Years',
-        eligibility: ['12th'],
+        eligibility: ['10th', '12th'],
+        requiredRoutes: ['puc_commerce'],
         entranceExams: ['University Entrance / Merit'],
-        outcomes: 'Accountant, Tax Assistant, Financial Analyst',
-        salary: '₹3L - ₹7L',
+        outcomes: 'Accountant, Tax Assistant, Financial Analyst, CA',
+        salary: '₹3L - ₹15L',
         roadmap: [
-          { step: 'Year 1', desc: 'Financial Accounting & Economics' },
-          { step: 'Year 2', desc: 'Corporate Accounting & Business Law' },
-          { step: 'Year 3', desc: 'Taxation, Auditing & Costing' }
+          { step: '10th', desc: 'Complete 10th Standard' },
+          { step: 'PUC Commerce', desc: 'Accounts, Business Studies, Economics' },
+          { step: 'Degree', desc: '3-Year B.Com + Professional Prep' },
+          { step: 'Career', desc: 'Corporate Finance / CA' }
         ],
         collegeKeywords: ['Commerce', 'Arts & Science', 'Degree College'],
         scholarshipKeywords: ['Commerce', 'General'],
-        prefMatch: { study_pref: ['degree3'], career_pref: ['stability', 'govt'] }
-      },
-      {
-        id: 'bba',
-        title: 'Bachelor of Business Administration (BBA)',
-        description: '3-year degree focusing on management principles, marketing, and HR.',
-        educationLevel: 'Degree',
-        duration: '3 Years',
-        eligibility: ['12th'],
-        entranceExams: ['University Entrance / Merit'],
-        outcomes: 'HR Executive, Marketing Manager, Business Analyst',
-        salary: '₹4L - ₹8L',
-        roadmap: [
-          { step: 'Year 1', desc: 'Principles of Management & Economics' },
-          { step: 'Year 2', desc: 'Marketing, HR & Financial Management' },
-          { step: 'Year 3', desc: 'Specializations & Industry Internship' }
-        ],
-        collegeKeywords: ['Management', 'Commerce', 'Degree College'],
-        scholarshipKeywords: ['Commerce', 'Merit'],
-        prefMatch: { study_pref: ['degree3'], career_pref: ['entrepreneur', 'salary'] }
+        prefMatch: { study_pref: ['degree3'], career_pref: ['stability', 'salary'] }
       },
       {
         id: 'diploma_commercial',
@@ -460,81 +304,18 @@ export const domainCatalogues: Record<string, DomainCatalogue> = {
         educationLevel: 'Diploma',
         duration: '3 Years',
         eligibility: ['10th'],
+        requiredRoutes: ['diploma'],
         entranceExams: ['State Polytechnic Entrance'],
-        outcomes: 'Stenographer, Executive Assistant, Junior Accountant',
+        outcomes: 'Stenographer, Executive Assistant',
         salary: '₹2L - ₹4L',
         roadmap: [
-          { step: 'Year 1', desc: 'Basic Accounting & Business Comm' },
-          { step: 'Year 2', desc: 'Shorthand, Typing & Office Mgmt' },
-          { step: 'Year 3', desc: 'Advanced Commercial Practice & Internship' }
+          { step: '10th', desc: 'Complete 10th Standard' },
+          { step: 'Diploma', desc: '3-Year Polytechnic in Commerce' },
+          { step: 'Career', desc: 'Executive Assistant / Stenographer' }
         ],
         collegeKeywords: ['Polytechnic', 'Commerce', 'Women\'s Polytechnic'],
         scholarshipKeywords: ['Welfare', 'OBC', 'Vocational'],
-        prefMatch: { study_pref: ['diploma'], career_pref: ['fast', 'govt'] }
-      }
-    ]
-  },
-  civil_infra: {
-    domainId: 'civil_infra',
-    domainName: 'Civil & Infrastructure',
-    pathways: [
-      {
-        id: 'civil_btech',
-        title: 'B.E. / B.Tech in Civil Engineering',
-        description: '4-year degree focusing on design, construction, and maintenance of physical infrastructure.',
-        educationLevel: 'Degree',
-        duration: '4 Years',
-        eligibility: ['12th'],
-        entranceExams: ['KCET', 'COMEDK UGET'],
-        outcomes: 'Civil Engineer, Structural Engineer, Site Engineer',
-        salary: '₹4L - ₹10L',
-        roadmap: [
-          { step: 'Year 1', desc: 'Engineering Mathematics & Basic Sciences' },
-          { step: 'Year 2', desc: 'Mechanics of Materials & Surveying' },
-          { step: 'Year 3', desc: 'Structural Analysis & Geotechnical Engg' },
-          { step: 'Year 4', desc: 'Construction Management & Project' }
-        ],
-        collegeKeywords: ['Engineering', 'Institute of Technology', 'Civil'],
-        scholarshipKeywords: ['Merit', 'Engineering'],
-        prefMatch: { study_pref: ['degree4'], career_pref: ['govt', 'stability', 'entrepreneur'] }
-      },
-      {
-        id: 'arch_barch',
-        title: 'Bachelor of Architecture (B.Arch)',
-        description: '5-year professional degree focusing on the art and science of designing buildings.',
-        educationLevel: 'Degree',
-        duration: '5 Years',
-        eligibility: ['12th'],
-        entranceExams: ['NATA', 'JEE Main Paper 2'],
-        outcomes: 'Architect, Urban Planner, Interior Designer',
-        salary: '₹5L - ₹12L',
-        roadmap: [
-          { step: 'Year 1-2', desc: 'Architectural Drawing & Design Basics' },
-          { step: 'Year 3-4', desc: 'Building Materials, Structures & Advanced Design' },
-          { step: 'Year 5', desc: 'Professional Practice & Thesis' }
-        ],
-        collegeKeywords: ['Architecture', 'Engineering', 'Design'],
-        scholarshipKeywords: ['Merit', 'Design'],
-        prefMatch: { study_pref: ['degree4'], career_pref: ['entrepreneur', 'creative'] }
-      },
-      {
-        id: 'civil_diploma',
-        title: 'Diploma in Civil Engineering',
-        description: '3-year diploma focusing on surveying, drafting, and site supervision.',
-        educationLevel: 'Diploma',
-        duration: '3 Years',
-        eligibility: ['10th'],
-        entranceExams: ['State Polytechnic Entrance'],
-        outcomes: 'Junior Engineer, Draftsman, Site Supervisor',
-        salary: '₹2.5L - ₹5L',
-        roadmap: [
-          { step: 'Year 1', desc: 'Applied Math & Science' },
-          { step: 'Year 2', desc: 'Surveying & CAD Drawing' },
-          { step: 'Year 3', desc: 'Estimation & Field Training' }
-        ],
-        collegeKeywords: ['Polytechnic', 'Technology', 'Civil'],
-        scholarshipKeywords: ['Welfare', 'OBC'],
-        prefMatch: { study_pref: ['diploma'], career_pref: ['fast', 'govt'] }
+        prefMatch: { study_pref: ['diploma_final'], career_pref: ['fast', 'govt'] }
       }
     ]
   },
@@ -546,97 +327,124 @@ export const domainCatalogues: Record<string, DomainCatalogue> = {
         id: 'law_ballb',
         title: 'Integrated Law (BA LLB)',
         description: '5-year integrated law degree combining liberal arts with legal studies.',
-        educationLevel: 'Degree',
+        educationLevel: 'Degree4',
         duration: '5 Years',
-        eligibility: ['12th'],
+        eligibility: ['10th', '12th'],
+        requiredRoutes: ['puc_arts', 'puc_commerce', 'puc_science'],
         entranceExams: ['CLAT', 'LSAT India'],
-        outcomes: 'Lawyer, Legal Advisor, Judge, Advocate',
+        outcomes: 'Lawyer, Legal Advisor, Judge',
         salary: '₹5L - ₹15L',
         roadmap: [
-          { step: 'Year 1-2', desc: 'Arts Foundation & Basic Legal Concepts' },
-          { step: 'Year 3-4', desc: 'Core Law Subjects & Moot Courts' },
-          { step: 'Year 5', desc: 'Specializations & Court Internships' }
+          { step: '10th', desc: 'Complete 10th Standard' },
+          { step: 'PUC', desc: 'Complete PUC in any stream' },
+          { step: 'Entrance', desc: 'Clear CLAT/LSAT' },
+          { step: 'Degree', desc: '5-Year Integrated BA LLB' },
+          { step: 'Career', desc: 'Lawyer / Advocate' }
         ],
         collegeKeywords: ['Law', 'University', 'Legal'],
         scholarshipKeywords: ['Law', 'General', 'Merit'],
         prefMatch: { study_pref: ['degree4'], career_pref: ['salary', 'stability', 'entrepreneur'] }
+      }
+    ]
+  },
+  civil_infra: {
+    domainId: 'civil_infra',
+    domainName: 'Civil & Infrastructure',
+    pathways: [
+      {
+        id: 'civil_btech',
+        title: 'B.E. / B.Tech in Civil Engineering',
+        description: '4-year degree focusing on design, construction, and maintenance of physical infrastructure.',
+        educationLevel: 'Degree4',
+        duration: '4 Years',
+        eligibility: ['10th', '12th'],
+        requiredRoutes: ['puc_science'],
+        entranceExams: ['KCET', 'COMEDK UGET'],
+        outcomes: 'Civil Engineer, Structural Engineer',
+        salary: '₹4L - ₹10L',
+        roadmap: [
+          { step: '10th', desc: 'Complete 10th Standard' },
+          { step: 'PUC Science', desc: 'Physics, Chemistry, Maths (PCM)' },
+          { step: 'Entrance', desc: 'KCET / JEE Main' },
+          { step: 'B.E. Degree', desc: '4-Year Engineering Program' },
+          { step: 'Career', desc: 'Civil / Structural Engineer' }
+        ],
+        collegeKeywords: ['Engineering', 'Institute of Technology', 'Civil'],
+        scholarshipKeywords: ['Merit', 'Engineering'],
+        prefMatch: { study_pref: ['degree4'], career_pref: ['govt', 'stability'] }
       },
       {
-        id: 'ba_general',
-        title: 'Bachelor of Arts (B.A)',
-        description: '3-year degree offering specializations in History, Economics, Political Science, or Languages.',
-        educationLevel: 'Degree',
+        id: 'civil_diploma',
+        title: 'Diploma in Civil Engineering',
+        description: '3-year diploma focusing on surveying, drafting, and site supervision.',
+        educationLevel: 'Diploma',
         duration: '3 Years',
-        eligibility: ['12th'],
-        entranceExams: ['Merit Based / University Entrance'],
-        outcomes: 'Teacher, Content Writer, Civil Services Prep',
-        salary: '₹3L - ₹6L',
+        eligibility: ['10th'],
+        requiredRoutes: ['diploma'],
+        entranceExams: ['State Polytechnic Entrance'],
+        outcomes: 'Junior Engineer, Draftsman',
+        salary: '₹2.5L - ₹5L',
         roadmap: [
-          { step: 'Year 1', desc: 'Foundational Arts Subjects' },
-          { step: 'Year 2', desc: 'Core Specialization Subjects' },
-          { step: 'Year 3', desc: 'Advanced Seminars & Project' }
+          { step: '10th', desc: 'Complete 10th Standard' },
+          { step: 'Diploma', desc: '3-Year Polytechnic in Civil' },
+          { step: 'Career', desc: 'Junior Engineer / Surveyor' }
         ],
-        collegeKeywords: ['Arts & Science', 'Degree College'],
-        scholarshipKeywords: ['General', 'Minority', 'Welfare'],
-        prefMatch: { study_pref: ['degree3'], career_pref: ['govt', 'creative', 'stability'] }
+        collegeKeywords: ['Polytechnic', 'Technology', 'Civil'],
+        scholarshipKeywords: ['Welfare', 'OBC'],
+        prefMatch: { study_pref: ['diploma_final'], career_pref: ['fast', 'govt'] }
       }
     ]
   }
 };
 
 export const generateAnalysis = (answers: Record<string, string>) => {
-  const stage = answers.academic_stage || '12th';
-  const domainId = answers.domain_interest; // Required answer
+  const stage = answers.academic_stage || '10th';
+  const domainId = answers.domain_interest; 
+  const route = answers.educational_route || '';
   const sPref = answers.study_pref || '';
   const cPref = answers.career_pref || '';
 
-  // 1. ISOLATE BY DOMAIN (The Core Architectural Fix)
-  // We ONLY fetch pathways belonging to the selected domain. No cross-contamination.
   const catalogue = domainCatalogues[domainId];
-  if (!catalogue) {
-    throw new Error('Invalid domain selected');
-  }
+  if (!catalogue) throw new Error('Invalid domain selected');
 
-  // Filter candidates by academic eligibility
-  // E.g., a 10th pass student cannot directly enroll in an MBBS or B.Tech (usually)
+  // STRICT RULE 1: Determine educational pathway and generate compatible careers ONLY
+  // Treat route and final qualification as HARD filters.
   let candidatePathways = catalogue.pathways.filter(pathway => {
-    return pathway.eligibility.includes(stage) || stage === '12th';
+    // 10th graders must match the chosen route.
+    if (stage === '10th' && route) {
+      if (!pathway.requiredRoutes.includes(route)) return false;
+    }
+    // Final Qualification hard filter
+    if (sPref === 'degree4' && pathway.educationLevel !== 'Degree4') return false;
+    if (sPref === 'degree3' && pathway.educationLevel !== 'Degree3') return false;
+    if (sPref === 'diploma_final' && pathway.educationLevel !== 'Diploma') return false;
+    if (sPref === 'vocational' && pathway.educationLevel !== 'Vocational') return false;
+    
+    return pathway.eligibility.includes(stage);
   });
 
-  // 2. SCORING WITHIN DOMAIN
+  // Ranking
   let scoredPaths = candidatePathways.map(p => {
-    let score = 0;
+    let score = 50; 
     let reasoningParts = [];
 
-    // Study Preference Match
-    if (p.prefMatch.study_pref.includes(sPref)) {
-      score += 40;
-      reasoningParts.push(`it matches your preference for a ${sPref.replace('degree4', '4+ year degree').replace('degree3', '3-year degree')} pathway`);
-    }
-
-    // Career Preference Match
     if (p.prefMatch.career_pref.includes(cPref)) {
       score += 30;
-      reasoningParts.push(`it aligns perfectly with your goal of ${cPref.replace('_', ' ')}`);
+      reasoningParts.push(`it aligns with your career goal of ${cPref.replace('_', ' ')}`);
     }
-
-    // Baseline relevance
-    score += 20;
 
     return {
       ...p,
       score,
-      matchPercentage: Math.min(99, Math.max(50, score + (Math.floor(Math.random() * 5)))),
+      matchPercentage: Math.min(99, score + (Math.floor(Math.random() * 5))),
       dynamicReasoning: reasoningParts.length > 0 
-        ? `${p.title} ranked highly in the ${catalogue.domainName} domain because ${reasoningParts.join(', and ')}.`
-        : `${p.title} is a solid alternative pathway within the ${catalogue.domainName} sector.`
+        ? `${p.title} perfectly matches your ${route.replace('_', ' ')} route and ${reasoningParts.join(' and ')}.`
+        : `${p.title} is a direct continuation of your chosen ${route.replace('_', ' ')} academic pathway.`
     };
   });
 
-  // Sort by score
   scoredPaths.sort((a, b) => b.score - a.score);
 
-  // If we don't have enough paths (e.g. 10th standard filtering removed too many), just show what we have
   const primaryRecs = scoredPaths.slice(0, 2).map(p => ({
     id: p.id,
     title: p.title,
@@ -657,16 +465,12 @@ export const generateAnalysis = (answers: Record<string, string>) => {
     outlook: { outcomes: p.outcomes }
   }));
 
-  // Aggregate metadata for UI
   const allExams = Array.from(new Set(scoredPaths.slice(0,2).flatMap(p => p.entranceExams)));
   const collegeKeywords = Array.from(new Set(scoredPaths.slice(0,2).flatMap(p => p.collegeKeywords)));
   const scholarshipKeywords = Array.from(new Set(scoredPaths.slice(0,2).flatMap(p => p.scholarshipKeywords)));
-
-  // Summaries
-  const prefMap: Record<string, string> = { salary: 'high earning potential', govt: 'government service', fast: 'quick employment', stability: 'long-term stability', entrepreneur: 'entrepreneurship', research: 'research and innovation' };
   
-  const summary = `You showed a primary dedication to the ${catalogue.domainName} sector, with a preference for ${prefMap[cPref] || cPref} via a ${sPref.replace('degree4', '4-Year Degree').replace('degree3', '3-Year Degree')} track.`;
-  const reasoning = `Since your goals are strictly isolated to the ${catalogue.domainName} domain, we have filtered out all unrelated fields (like medicine or arts) to provide specialized, hyper-relevant paths.`;
+  const summary = `Based on your selection, you are planning a ${route.toUpperCase().replace('_', ' ')} route in the ${catalogue.domainName} sector aiming for a ${sPref.replace('degree4', '4-Year Degree').replace('degree3', '3-Year Degree').replace('diploma_final', 'Diploma')}.`;
+  const reasoning = `We have strictly filtered the career catalogue. The recommendations below reflect ONLY pathways that are academically possible via your chosen ${route.toUpperCase().replace('_', ' ')} route. For example, by selecting ${route}, unrelated routes like ITI or alternate degrees have been entirely excluded.`;
 
   return {
     summary,
